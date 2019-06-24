@@ -1,0 +1,18 @@
+proj:       3
+zone:       0
+north:      5N
+south:      0
+east:       100E
+west:       95E
+cols:       6000
+rows:       6000
+e-w resol:  0:00:03
+n-s resol:  0:00:03
+top:        1.000000000000000
+bottom:     0.000000000000000
+cols3:      6000
+rows3:      6000
+depths:     1
+e-w resol3: 0:00:03
+n-s resol3: 0:00:03
+t-b resol:  1

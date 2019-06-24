@@ -1,0 +1,12 @@
+proj:       3
+zone:       0
+north:      5N
+south:      0
+east:       100E
+west:       95E
+cols:       6000
+rows:       6000
+e-w resol:  0:00:03
+n-s resol:  0:00:03
+format:     3
+compressed: 5
