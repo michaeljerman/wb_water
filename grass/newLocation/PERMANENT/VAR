@@ -1,8 +1,0 @@
-<<<<<<< HEAD
-DB_DRIVER: sqlite
-DB_DATABASE: $GISDBASE/$LOCATION_NAME/$MAPSET/sqlite/sqlite.db
-=======
-version https://git-lfs.github.com/spec/v1
-oid sha256:16b17c8055f7092cde8937b6ab1863d82caf931cafc27fd1bb3d746153fd4b25
-size 81
->>>>>>> cda0126a08dd2252d2bead0eb2580d34e88659a6
