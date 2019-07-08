@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 proj:       3
 zone:       0
 north:      5N
@@ -16,3 +17,8 @@ depths:     1
 e-w resol3: 0:00:03
 n-s resol3: 0:00:03
 t-b resol:  1
+=======
+version https://git-lfs.github.com/spec/v1
+oid sha256:645b5a9f070a48a07908ab1ac6badd4de7ca7f1206911f0d1422a7042816903a
+size 333
+>>>>>>> cda0126a08dd2252d2bead0eb2580d34e88659a6
