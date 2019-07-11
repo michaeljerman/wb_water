@@ -49,43 +49,39 @@ df.stn_pairs$dist <- pbsapply(1:dim(df.stn_pairs)[1], function(x){
 write.csv(df.stn_pairs, "data/india_stn_pairs_distances.csv", row.names=F)
 
 
-########## This is all wrong!!!
-########## Need to write snapped stp data to file to match later
-########## Just like stn data above
-########## stp_index is not right! it's the "cat" number from grass
+## STPs
 
-stp <- st_read("data/plants.shp") %>%
-    group_by(stp_index) %>%
-    summarize(long = long[1],
-              lat = lat[1])
+india_stp_points <- read.csv("data/india_plant_points.csv", header=F, sep=" ")
+stp_vec <- india_stp_points$V4
 
-stn_stp_raw <- read.csv("data/india_stn_plants.csv")
-stn_stp <- stn_stp_raw %>%
-    mutate(stp = stp$stp_index[stn_stp_raw$stp_index]) %>%
+stn_stp_pairs <- read.csv("data/india_stn_plants.csv") %>%
+    mutate(stp = stp_vec[stp_index]) %>% 
     select(stncode, stp) %>%
     filter(!is.na(stp))
+
+stp <- st_read("data/plants.shp")
 
 dist_fun_stp <- function(stn, plant){
     longlat1 <- c(df.stn.all$long[df.stn.all$stncode==stn],
                   df.stn.all$lat[df.stn.all$stncode==stn])
-    longlat2 <- c(stp$long[stp$stp_index==plant],
-                  stp$lat[stp$stp_index==plant])
+    longlat2 <- c(stp$long[stp$stp_index==plant][1],
+                  stp$lat[stp$stp_index==plant][1])
     d <- distHaversine(longlat1, longlat2)/1000
     if (is.numeric(d) == T){
-        out = d
-    }
-    else out == NA
+        out = d[1]
+    } else out <- NA
     return(out)
 }
 
-stn_stp$dist <- pbsapply(1:dim(stn_stp)[1], function(x){
-    dist_fun_stp(stn_stp$stncode[x], stn_stp$stp[x])
+stn_stp_pairs$dist <- pbsapply(1:dim(stn_stp_pairs)[1], function(x){
+    dist_fun_stp(stn_stp_pairs$stncode[x], stn_stp_pairs$stp[x])
 }, cl=2)
 
-stncode <- stn_stp$stncode[2005]
-stp_stncode <- stn_stp_raw$stp_index[stn_stp_raw$stncode==stncode]
+df.stp <- stp %>% data.frame()
 
-plot(df.stn.all[, c("long", "lat")])
+stncode <- stn_stp_pairs$stncode[1200]
+stp_stncode <- stn_stp_pairs$stp[stn_stp_pairs$stncode==stncode]
+plot(df.stp[, c("long", "lat")])
 par(new=T)
 plot(stp$long[stp$stp_index %in% stp_stncode], stp$lat[stp$stp_index %in% stp_stncode], xlim=range(df.stn.all$long), ylim=range(df.stn.all$lat), col="red", lwd=5)
 par(new=T)
