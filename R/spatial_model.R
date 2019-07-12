@@ -8,9 +8,14 @@ library(stats4)
 
 dat_dir <- "data/wb_india/WorldBank_WaterQualityData_India/"
 
+## Pollution data
 df.cpcb <- read.dta13(paste0(dat_dir, "cpcb_data_all.dta"))
 df.cwc <- read.dta13(paste0(dat_dir, "cwc_data_all.dta"))
 
+## STP data
+stn_pairs <- read.csv("data/india_stn_pairs_distances.csv")
+stn_stp <- read.csv("data/india_stn_stp_pairs_distances.csv")
+stp <- read.csv("data/stp_clean.csv")
 
 ## fcoli clean
 df.cpcb.fcoli <- df.cpcb %>%
@@ -31,8 +36,12 @@ df.fcoli <- df.cwc %>%
     summarize(fcoli = mean(fcoli)) %>%
     rbind(df.cpcb.fcoli) 
 
+## lights data
+lights <- read.csv("data/india_station_lights_1k.csv") %>%
+    select(-system.index, -.geo, -lngtd_f, -lttd_fn) %>%
+    gather("year", "lights", -stncode) %>%
+    mutate(year = as.numeric(as.character(substr(year, 2, 5))))
 
-stn_pairs <- read.csv("data/india_stn_pairs_distances.csv")
 
 years <- unique(df.fcoli$year)
 
@@ -77,9 +86,50 @@ save(df.fcoli, Ivec, Jvec, Dvec, file="data/fcoli_data.RData")
 
 load("data/fcoli_data.RData")
 
+## Create treatment distance vector
+## Make list of distances to each (immediately) upstream stp open in time t
+max_year <- max(df.fcoli$year)
+min_year <- min(df.fcoli$year)
 
+stp.trunc <- stp %>%
+    filter(year < max_year & year > min_year)
+
+stp.list <- lapply(stp.trunc$index, function(i){
+    open_year <- stp.trunc$year[stp.trunc$index==i][1]
+    data.frame(stp = i, year = seq(open_year, max_year))
+})             
+
+df.stp <- do.call(rbind, stp.list) 
+
+year_closest_down <- function(i){
+    year <- df.stp$year[i]
+    stp_i <- df.stp$stp[i]
+    year_stations <- unique(df.fcoli$stncode[df.fcoli$year == year])
+    down_stations <- stn_stp %>%
+        filter(stp == stp_i & stncode %in% year_stations)
+    min_dist <- min(down_stations$dist)
+    closest_ind <- which(down_stations$dist == min_dist)
+    down_stn <- down_stations$stncode[closest_ind]
+    if (length(down_stn) == 1){
+        out <- c(down_stn, min_dist)
+    } else out <- c(NA, NA)
+    return(out)
+}
+
+df.stp$stncode <- pbsapply(1:length(df.stp$stp),
+      function(x) { year_closest_down(x)[1] }, cl=3)
+
+df.stp$dist <- pbsapply(1:length(df.stp$stp),
+      function(x) { year_closest_down(x)[2] }, cl=3)
+
+df.stp <- df.stp %>% filter(!is.na(dist))
     
-N <- dim(df.fcoli)[1]
+TK_vec <- sapply(min(df.stp$year):max(df.stp$year), function(y){
+    stns_y <- df.stp$stncode[df.stp$year == y]
+    return(max(table(stns_y)))})
+
+
+N <- length(df.coli$fcoli)
 y <- df.fcoli$fcoli
 x <- df.f$lights
 s <- factor(df.fcoli$stncode)
@@ -103,12 +153,10 @@ mle1 <- mle(loglik, start=list(lambda=1, sigma2=5), lower=c(0.001,0.001),
 summary(mle1)
 
 
-lights <- read.csv("data/india_station_lights_1k.csv") %>%
-    select(-system.index, -.geo, -lngtd_f, -lttd_fn) %>%
-    gather("year", "lights", -stncode) %>%
-    mutate(year = as.numeric(as.character(substr(year, 2, 5))))
 
-df.f <- df.fcoli %>%
+## lights
+
+    df.f <- df.fcoli %>%
     left_join(lights) %>%
     filter(!is.na(lights))
 

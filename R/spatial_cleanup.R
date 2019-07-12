@@ -77,13 +77,15 @@ stn_stp_pairs$dist <- pbsapply(1:dim(stn_stp_pairs)[1], function(x){
     dist_fun_stp(stn_stp_pairs$stncode[x], stn_stp_pairs$stp[x])
 }, cl=2)
 
-df.stp <- stp %>% data.frame()
+write.csv(stn_stp_pairs, "data/india_stn_stp_pairs_distances.csv", row.names=F)
 
-stncode <- stn_stp_pairs$stncode[1200]
-stp_stncode <- stn_stp_pairs$stp[stn_stp_pairs$stncode==stncode]
-plot(df.stp[, c("long", "lat")])
-par(new=T)
-plot(stp$long[stp$stp_index %in% stp_stncode], stp$lat[stp$stp_index %in% stp_stncode], xlim=range(df.stn.all$long), ylim=range(df.stn.all$lat), col="red", lwd=5)
-par(new=T)
-plot(df.stn.all[df.stn.all$stncode == stncode, c("long", "lat")], xlim=range(df.stn.all$long), ylim=range(df.stn.all$lat), col="blue", lwd=5)
+## df.stp <- stp %>% data.frame()
+
+## stncode <- stn_stp_pairs$stncode[1200]
+## stp_stncode <- stn_stp_pairs$stp[stn_stp_pairs$stncode==stncode]
+## plot(df.stp[, c("long", "lat")])
+## par(new=T)
+## plot(stp$long[stp$stp_index %in% stp_stncode], stp$lat[stp$stp_index %in% stp_stncode], xlim=range(df.stn.all$long), ylim=range(df.stn.all$lat), col="red", lwd=5)
+## par(new=T)
+## plot(df.stn.all[df.stn.all$stncode == stncode, c("long", "lat")], xlim=range(df.stn.all$long), ylim=range(df.stn.all$lat), col="blue", lwd=5)
         
