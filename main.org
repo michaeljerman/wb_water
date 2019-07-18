@@ -1,0 +1,14 @@
+#+latex_header: \usepackage{fullpage} \usepackage{threeparttable}
+#+options: toc:nil num:nil 
+#+title: Main Results
+#+date: \today
+#+author: 
+
+* Difference-in-Differences
+- Model:
+
+\[ Y_t = f(x) \]
+
+* Upstream/Downstream Pairs
+* Local Regressions
+* Spatial Model
