@@ -1,0 +1,27 @@
+#+latex_header: \usepackage{fullpage} \usepackage{caption} \usepackage{rotating}
+#+options: toc:nil num:nil 
+#+title: Main Results
+#+date: \today
+#+author: 
+
+* Difference-in-Differences
+- Model:
+
+\[ Y_{it} = \beta_1 \sum_{s}T_{ist} + \beta_2 T_{it} t + X_{it}\gamma + \alpha_i + \varepsilon_{it} \]
+
+- $Y_{it}$: Pollution measured at station $i$ in year $t$
+- $T_{it}$: Treatment variable, equal to 1 if STP open within $d$ km upstream
+- $t$: Linear time trend
+- $alpha_i$: Monitoring station FE
+
+* Upstream/Downstream Pairs
+* Local Regressions
+* Quadratic Distance
+
+* Power 
+
+* Tables and Figures
+
+#+begin_latex
+\input{figures/did_china.tex}
+#+end_latex

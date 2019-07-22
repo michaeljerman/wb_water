@@ -1,45 +1,60 @@
-% Created 2019-07-18 Thu 12:48
-% Intended LaTeX compiler: pdflatex
+% Created 2019-07-22 Mon 16:03
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usepackage{fullpage} \usepackage{threeparttable}
+\tolerance=1000
+\usepackage{fullpage} \usepackage{caption} \usepackage{rotating}
 \date{\today}
 \title{Main Results}
 \hypersetup{
- pdfauthor={},
- pdftitle={Main Results},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
 \section*{Difference-in-Differences}
-\label{sec:org54a666a}
+\label{sec-1}
 \begin{itemize}
 \item Model:
 \end{itemize}
 
-\[ Y_t = f(x) \]
+\[ Y_{it} = \beta_1 \sum_{s}T_{ist} + \beta_2 T_{it} t + X_{it}\gamma + \alpha_i + \varepsilon_{it} \]
+
+\begin{itemize}
+\item $Y_{it}$: Pollution measured at station $i$ in year $t$
+\item $T_{it}$: Treatment variable, equal to 1 if STP open within $d$ km upstream
+\item $t$: Linear time trend
+\item $alpha_i$: Monitoring station FE
+\end{itemize}
 
 \section*{Upstream/Downstream Pairs}
-\label{sec:orga72489c}
+\label{sec-2}
 \section*{Local Regressions}
-\label{sec:org53be47b}
-\section*{Spatial Model}
-\label{sec:org345c590}
+\label{sec-3}
+\section*{Quadratic Distance}
+\label{sec-4}
+
+\section*{Power}
+\label{sec-5}
+
+\section*{Tables and Figures}
+\label{sec-6}
+
+\input{figures/did_china.tex}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
