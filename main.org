@@ -5,23 +5,27 @@
 #+author: 
 
 * Difference-in-Differences
-- Model:
 
-\[ Y_{it} = \beta_1 \sum_{s}T_{ist} + \beta_2 T_{it} t + X_{it}\gamma + \alpha_i + \varepsilon_{it} \]
+\[ Y_{it} = \beta_1 \sum_{s}\left(T_{ist} + \beta_2 T_{ist} t + \beta_3 D_{ist} t\right) + \alpha_i + \gamma_t + \varepsilon_{it} \]
 
-- $Y_{it}$: Pollution measured at station $i$ in year $t$
-- $T_{it}$: Treatment variable, equal to 1 if STP open within $d$ km upstream
-- $t$: Linear time trend
-- $alpha_i$: Monitoring station FE
 
-* Upstream/Downstream Pairs
 * Local Regressions
-* Quadratic Distance
-
 * Power 
 
 * Tables and Figures
 
 #+begin_latex
-\input{figures/panels.tex}
+\input{figures/did_india_main.tex}
+#+end_latex
+
+#+begin_latex
+\input{figures/did_india_other.tex}
+#+end_latex
+
+#+begin_latex
+\input{figures/did_india_other_b.tex}
+#+end_latex
+
+#+begin_latex
+\input{figures/did_china.tex}
 #+end_latex

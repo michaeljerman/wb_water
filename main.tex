@@ -1,4 +1,4 @@
-% Created 2019-07-22 Mon 16:03
+% Created 2019-07-25 Thu 18:52
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -29,31 +29,23 @@
 
 \section*{Difference-in-Differences}
 \label{sec-1}
-\begin{itemize}
-\item Model:
-\end{itemize}
 
-\[ Y_{it} = \beta_1 \sum_{s}T_{ist} + \beta_2 T_{it} t + X_{it}\gamma + \alpha_i + \varepsilon_{it} \]
+\[ Y_{it} = \beta_1 \sum_{s}\left(T_{ist} + \beta_2 T_{ist} t + \beta_3 D_{ist} t\right) + \alpha_i + \gamma_t + \varepsilon_{it} \]
 
-\begin{itemize}
-\item $Y_{it}$: Pollution measured at station $i$ in year $t$
-\item $T_{it}$: Treatment variable, equal to 1 if STP open within $d$ km upstream
-\item $t$: Linear time trend
-\item $alpha_i$: Monitoring station FE
-\end{itemize}
 
-\section*{Upstream/Downstream Pairs}
-\label{sec-2}
 \section*{Local Regressions}
-\label{sec-3}
-\section*{Quadratic Distance}
-\label{sec-4}
-
+\label{sec-2}
 \section*{Power}
-\label{sec-5}
+\label{sec-3}
 
 \section*{Tables and Figures}
-\label{sec-6}
+\label{sec-4}
+
+\input{figures/did_india_main.tex}
+
+\input{figures/did_india_other.tex}
+
+\input{figures/did_india_other_b.tex}
 
 \input{figures/did_china.tex}
 % Emacs 25.2.2 (Org mode 8.2.10)
