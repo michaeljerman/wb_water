@@ -121,11 +121,12 @@ radfun10 <- function(i){
                year >= min_year,
                year <= max_year) %>%
         mutate(stp=p,
-               tau=year - yr)
+               tau=year - yr,
+               downstream = down)
     return(df.out)
 }
 
-l.i.10k <- pblapply(1:dim(df.i.10)[1], radfun10, cl=2)
+l.i.10k <- pblapply(1:dim(df.i.10)[1], radfun10, cl=3)
 df.i.poll.10 <- do.call(rbind, l.i.10k)         
 
 radfun25 <- function(i){
@@ -140,11 +141,12 @@ radfun25 <- function(i){
                year >= min_year,
                year <= max_year) %>%
         mutate(stp=p,
-               tau=year - yr)
+               tau=year - yr,
+               downstream = down)
     return(df.out)
 }
 
-l.i.25k <- pblapply(1:dim(df.i.25)[1], radfun25, cl=2)
+l.i.25k <- pblapply(1:dim(df.i.25)[1], radfun25, cl=3)
 df.i.poll.25 <- do.call(rbind, l.i.25k)         
 
 radfun50 <- function(i){
@@ -159,11 +161,12 @@ radfun50 <- function(i){
                year >= min_year,
                year <= max_year) %>%
         mutate(stp=p,
-               tau=year - yr)
+               tau=year - yr,
+               downstream = down)
     return(df.out)
 }
 
-l.i.50k <- pblapply(1:dim(df.i.50)[1], radfun50, cl=2)
+l.i.50k <- pblapply(1:dim(df.i.50)[1], radfun50, cl=3)
 df.i.poll.50 <- do.call(rbind, l.i.50k)
 
 write.csv(df.i.poll.10, "data/india_radius_10k", row.names=F)
@@ -258,11 +261,12 @@ radfun25.c <- function(i){
                year >= min_year,
                year <= max_year) %>%
         mutate(stp=p,
-               tau=year - yr)
+               tau=year - yr,
+               downstream = down)
     return(df.out)
 }
 
-l.c.25k <- pblapply(1:dim(df.c.25)[1], radfun25.c, cl=2)
+l.c.25k <- pblapply(1:dim(df.c.25)[1], radfun25.c, cl=3)
 df.c.poll.25 <- do.call(rbind, l.c.25k)         
 
 radfun50.c <- function(i){
@@ -277,11 +281,12 @@ radfun50.c <- function(i){
                year >= min_year,
                year <= max_year) %>%
         mutate(stp=p,
-               tau=year - yr)
+               tau=year - yr,
+               downstream = down)
     return(df.out)
 }
 
-l.c.50k <- pblapply(1:dim(df.c.50)[1], radfun50.c, cl=2)
+l.c.50k <- pblapply(1:dim(df.c.50)[1], radfun50.c, cl=3)
 df.c.poll.50 <- do.call(rbind, l.c.50k)
 
 write.csv(df.c.poll.25, "data/china_radius_25k", row.names=F)
