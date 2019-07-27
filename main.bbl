@@ -19,6 +19,118 @@
 
 \refsection{0}
   \datalist[entry]{nyt/global//global/global}
+    \entry{auffhammer2011}{article}{}
+      \name{author}{2}{}{%
+        {{uniquename=0,uniquepart=base,hash=e874c4023a2fe13b0cb852eb5dac07b2}{%
+           family={Auffhammer},
+           familyi={A\bibinitperiod},
+           given={Maximilian},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=51d07a921854b9ed1bfd092d1e2876ba}{%
+           family={Kellogg},
+           familyi={K\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {JSTOR}%
+      }
+      \strng{namehash}{2805593368deb519844314297257bd51}
+      \strng{fullhash}{2805593368deb519844314297257bd51}
+      \strng{bibnamehash}{2805593368deb519844314297257bd51}
+      \strng{authorbibnamehash}{2805593368deb519844314297257bd51}
+      \strng{authornamehash}{2805593368deb519844314297257bd51}
+      \strng{authorfullhash}{2805593368deb519844314297257bd51}
+      \field{sortinit}{A}
+      \field{sortinithash}{a3dcedd53b04d1adfd5ac303ecd5e6fa}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The American Economic Review}
+      \field{title}{Clearing the air? The effects of gasoline content regulation on air quality}
+      \field{year}{2011}
+      \field{pages}{2687\bibrangedash 2722}
+      \range{pages}{36}
+      \verb{urlraw}
+      \verb http://www.jstor.org/stable/23045655
+      \endverb
+      \verb{url}
+      \verb http://www.jstor.org/stable/23045655
+      \endverb
+    \endentry
+    \entry{css}{article}{}
+      \name{author}{1}{}{%
+        {{uniquename=0,uniquepart=base,hash=8adc741a4cd69acdbff513f228cd9e72}{%
+           family={{CSS, The Center for Sustainable Systems}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{8adc741a4cd69acdbff513f228cd9e72}
+      \strng{fullhash}{8adc741a4cd69acdbff513f228cd9e72}
+      \strng{bibnamehash}{8adc741a4cd69acdbff513f228cd9e72}
+      \strng{authorbibnamehash}{8adc741a4cd69acdbff513f228cd9e72}
+      \strng{authornamehash}{8adc741a4cd69acdbff513f228cd9e72}
+      \strng{authorfullhash}{8adc741a4cd69acdbff513f228cd9e72}
+      \field{sortinit}{C}
+      \field{sortinithash}{4c244ceae61406cdc0cc2ce1cb1ff703}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{University of Michigan}
+      \field{title}{U.S. Wastewater Treatment Factsheet}
+      \field{year}{2015}
+    \endentry
+    \entry{fowlie2012}{article}{}
+      \name{author}{3}{}{%
+        {{uniquename=0,uniquepart=base,hash=6ba89dfd546ba8700ebff98453ece5d6}{%
+           family={Fowlie},
+           familyi={F\bibinitperiod},
+           given={Meredith},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=de7dfa3081871a50a1ae35c09af0e1a6}{%
+           family={Holland},
+           familyi={H\bibinitperiod},
+           given={Stephen\bibnamedelima P},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=60ade2b04024d75fc50bd6588018d28a}{%
+           family={Mansur},
+           familyi={M\bibinitperiod},
+           given={Erin\bibnamedelima T},
+           giveni={E\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {JSTOR}%
+      }
+      \strng{namehash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \strng{fullhash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \strng{bibnamehash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \strng{authorbibnamehash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \strng{authornamehash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \strng{authorfullhash}{41b2652e76a5414eb678e5f8d08c0d05}
+      \field{sortinit}{F}
+      \field{sortinithash}{fb0c0faa89eb6abae8213bf60e6799ea}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The American Economic Review}
+      \field{title}{What do emissions markets deliver and to whom? Evidence from Southern California's NO X trading program}
+      \field{year}{2012}
+      \field{pages}{965\bibrangedash 993}
+      \range{pages}{29}
+      \verb{urlraw}
+      \verb http://www.jstor.org/stable/23245441
+      \endverb
+      \verb{url}
+      \verb http://www.jstor.org/stable/23245441
+      \endverb
+    \endentry
     \entry{greenstone2013}{article}{}
       \name{author}{2}{}{%
         {{uniquename=0,uniquepart=base,hash=23e2201fd0a08bee5f8f929d238f6472}{%
@@ -63,6 +175,236 @@
       \verb{url}
       \verb http://www.aeaweb.org/articles?id=10.1257/aer.104.10.3038
       \endverb
+    \endentry
+    \entry{greenstone2015}{article}{}
+      \name{author}{2}{}{%
+        {{uniquename=0,uniquepart=base,hash=23e2201fd0a08bee5f8f929d238f6472}{%
+           family={Greenstone},
+           familyi={G\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=5fd5b23e5ac58db2ca19d0ff5b6ac300}{%
+           family={Jack},
+           familyi={J\bibinitperiod},
+           given={B\bibnamedelima Kelsey},
+           giveni={B\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \strng{fullhash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \strng{bibnamehash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \strng{authorbibnamehash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \strng{authornamehash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \strng{authorfullhash}{df2ce75c6c58337d70cdbba7d0ebb947}
+      \field{sortinit}{G}
+      \field{sortinithash}{62eb2aa29549e4fdbd3cb154ec5711cb}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Economic Literature}
+      \field{number}{1}
+      \field{title}{Envirodevonomics: A Research Agenda for an Emerging Field}
+      \field{volume}{53}
+      \field{year}{2015}
+      \field{pages}{5\bibrangedash 42}
+      \range{pages}{38}
+    \endentry
+    \entry{keiser2018}{article}{}
+      \name{author}{2}{}{%
+        {{uniquename=0,uniquepart=base,hash=4181450cbcb47500831d11c08514c1de}{%
+           family={Keiser},
+           familyi={K\bibinitperiod},
+           given={David\bibnamedelima A},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=5b6cfcad3f781db23a02e4d7e6f50f62}{%
+           family={Shapiro},
+           familyi={S\bibinitperiod},
+           given={Joseph\bibnamedelima S},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \strng{fullhash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \strng{bibnamehash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \strng{authorbibnamehash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \strng{authornamehash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \strng{authorfullhash}{14e8f2f8cdae1f2dcb3464b6fd7e3736}
+      \field{sortinit}{K}
+      \field{sortinithash}{d3edc18d54b9438a72c24c925bfb38f4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{{Since the 1972 U.S. Clean Water Act, government and industry have invested over \\$\\{\\\\$\\}\\$1 trillion to abate water pollution, or \\$\\{\\\\$\\}\\$100 per person-year. Over half of U.S. stream and river miles, however, still violate pollution standards. We use the most comprehensive set of files ever compiled on water pollution and its determinants, including 50 million pollution readings from 240,000 monitoring sites and a network model of all U.S. rivers, to study water pollution’s trends, causes, and welfare consequences. We have three main findings. First, water pollution concentrations have fallen substantially. Between 1972 and 2001, for example, the share of waters safe for fishing grew by 12 percentage points. Second, the Clean Water Act’s grants to municipal wastewater treatment plants, which account for \\$\\{\\\\$\\}\\$650 billion in expenditure, caused some of these declines. Through these grants, it cost around \\$\\{\\\\$\\}\\$1.5 million (2014 dollars) to make one river-mile fishable for a year. We find little displacement of municipal expenditure due to a federal grant. Third, the grants’ estimated effects on housing values are smaller than the grants’ costs; we carefully discuss welfare implications.}}
+      \field{issn}{0033-5533}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{month}{09}
+      \field{number}{1}
+      \field{title}{{Consequences of the Clean Water Act and the Demand for Water Quality*}}
+      \field{volume}{134}
+      \field{year}{2018}
+      \field{pages}{349\bibrangedash 396}
+      \range{pages}{48}
+      \verb{doi}
+      \verb 10.1093/qje/qjy019
+      \endverb
+      \verb{eprint}
+      \verb http://oup.prod.sis.lan/qje/article-pdf/134/1/349/27494564/qjy019.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/qje/qjy019
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/qje/qjy019
+      \endverb
+    \endentry
+    \entry{lipscomb2015}{article}{}
+      \name{author}{2}{}{%
+        {{uniquename=0,uniquepart=base,hash=91a15ba518ad60f456df05a9a090a1ad}{%
+           family={Lipscomb},
+           familyi={L\bibinitperiod},
+           given={Molly},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=e9878ac34e7ffcdb6c7cb85743a22525}{%
+           family={Mobarak},
+           familyi={M\bibinitperiod},
+           given={Ahmed\bibnamedelima Mushfiq},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{82c0b355f44569636828e37087c03884}
+      \strng{fullhash}{82c0b355f44569636828e37087c03884}
+      \strng{bibnamehash}{82c0b355f44569636828e37087c03884}
+      \strng{authorbibnamehash}{82c0b355f44569636828e37087c03884}
+      \strng{authornamehash}{82c0b355f44569636828e37087c03884}
+      \strng{authorfullhash}{82c0b355f44569636828e37087c03884}
+      \field{sortinit}{L}
+      \field{sortinithash}{dad3efd0836470093a7b4a7bb756eb8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Forthcoming, Review of Economic Studies}
+      \field{title}{Decentralization and Water Pollution Spillovers: Evidence from the Re-drawing of County Boundaries in Brazil}
+      \field{year}{2015}
+    \endentry
+    \entry{cpcb2008}{report}{}
+      \name{author}{1}{}{%
+        {{uniquename=0,uniquepart=base,hash=e1b4ffb3220f1c6a624b7f694e989bcd}{%
+           family={Mauskar},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {Ministry of Environment}%
+        {Forests}%
+      }
+      \list{location}{1}{%
+        {Delhi, India}%
+      }
+      \strng{namehash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \strng{fullhash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \strng{bibnamehash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \strng{authorbibnamehash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \strng{authornamehash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \strng{authorfullhash}{e1b4ffb3220f1c6a624b7f694e989bcd}
+      \field{sortinit}{M}
+      \field{sortinithash}{2e5c2f51f7fa2d957f3206819bf86dc3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Evaluation of Operation and Maintenance of Sewage Treatment Plants in India, 2007}
+      \field{type}{techreport}
+      \field{year}{2008}
+    \endentry
+    \entry{hindu}{article}{}
+      \name{author}{1}{}{%
+        {{uniquename=0,uniquepart=base,hash=7b284b78d680cdeb88c3df05a4a30d40}{%
+           family={{The Hindu}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \strng{fullhash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \strng{bibnamehash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \strng{authorbibnamehash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \strng{authornamehash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \strng{authorfullhash}{7b284b78d680cdeb88c3df05a4a30d40}
+      \field{sortinit}{T}
+      \field{sortinithash}{51f9faf24c60c62ca764a77f78cf5666}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{8}
+      \field{title}{Ganga Action Plan bears no fruit}
+      \field{year}{2004}
+    \endentry
+    \entry{nrcd2013}{report}{}
+      \name{author}{1}{}{%
+        {{uniquename=0,uniquepart=base,hash=8707957a2bfd5d725a5153dff647674d}{%
+           family={Tyagi},
+           familyi={T\bibinitperiod},
+           given={Ajay},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{2}{%
+        {Central Pollution Control Board, Ministry of Environment}%
+        {Forests}%
+      }
+      \list{location}{1}{%
+        {Delhi, India}%
+      }
+      \strng{namehash}{8707957a2bfd5d725a5153dff647674d}
+      \strng{fullhash}{8707957a2bfd5d725a5153dff647674d}
+      \strng{bibnamehash}{8707957a2bfd5d725a5153dff647674d}
+      \strng{authorbibnamehash}{8707957a2bfd5d725a5153dff647674d}
+      \strng{authornamehash}{8707957a2bfd5d725a5153dff647674d}
+      \strng{authorfullhash}{8707957a2bfd5d725a5153dff647674d}
+      \field{sortinit}{T}
+      \field{sortinithash}{51f9faf24c60c62ca764a77f78cf5666}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Performance Evaluation of Sewage Treatment Plants Under NRCD}
+      \field{type}{techreport}
+      \field{year}{2013}
+    \endentry
+    \entry{indiatoday}{article}{}
+      \name{author}{1}{}{%
+        {{uniquename=0,uniquepart=base,hash=48b281b4452c06d4ae8187451c728942}{%
+           family={Yadav},
+           familyi={Y\bibinitperiod},
+           given={Shyamlal},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{48b281b4452c06d4ae8187451c728942}
+      \strng{fullhash}{48b281b4452c06d4ae8187451c728942}
+      \strng{bibnamehash}{48b281b4452c06d4ae8187451c728942}
+      \strng{authorbibnamehash}{48b281b4452c06d4ae8187451c728942}
+      \strng{authornamehash}{48b281b4452c06d4ae8187451c728942}
+      \strng{authorfullhash}{48b281b4452c06d4ae8187451c728942}
+      \field{sortinit}{Y}
+      \field{sortinithash}{6ae2ff5458ff901249c2745238c951b7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{http://indiatoday.intoday.in/story/'If+we+do+not+change+the+National+River+Conservation+Plan,+the+money+will+continue+to+get+wasted'/1/76482.html}
+      \field{journaltitle}{India Today}
+      \field{month}{12}
+      \field{note}{\url{http://indiatoday.intoday.in/story/'If+we+do+not+change+the+National+River+Conservation+Plan,+the+money+will+continue+to+get+wasted'/1/76482.html} Accessed: 8/19/2016}
+      \field{title}{If we do not change the National River Conservation Plan, the money will continue to get wasted}
+      \field{year}{2009}
     \endentry
   \enddatalist
 \endrefsection
