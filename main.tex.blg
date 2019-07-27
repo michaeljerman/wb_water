@@ -1,0 +1,5 @@
+[1] Config.pm:304> INFO - This is Biber 2.12
+[2] Config.pm:307> INFO - Logfile is 'main.tex.blg'
+[123] biber:315> INFO - === Fri Jul 26, 2019, 17:41:57
+[238] Utils.pm:209> ERROR - Cannot find control file 'main.tex.bcf'! - Did latex run successfully on your .tex file before you ran biber?
+[240] Biber.pm:114> INFO - ERRORS: 1

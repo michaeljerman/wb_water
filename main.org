@@ -1,31 +1,210 @@
-#+latex_header: \usepackage{fullpage} \usepackage{caption} \usepackage{rotating}
-#+options: toc:nil num:nil 
-#+title: Main Results
+#+latex_header: \usepackage{caption} 
+#+latex_header: \usepackage{rotating}
+#+latex_header: \usepackage[backend=biber, style=authoryear, natbib=true, url=false, doi=false, eprint=false]{biblatex}
+#+latex_header: \addbibresource{bib.bib}
+#+latex_header: \usepackage{graphicx}
+#+latex_header: \usepackage{subcaption}
+#+latex_header: \usepackage{setspace}
+#+latex_header: \doublespacing
+#+options: toc:nil 
+#+title: Preliminary Results
 #+date: \today
 #+author: 
 
-* Difference-in-Differences
+* Empirical Models
 
-\[ Y_{it} = \beta_1 \sum_{s}\left(T_{ist} + \beta_2 T_{ist} t + \beta_3 D_{ist} t\right) + \alpha_i + \gamma_t + \varepsilon_{it} \]
+Two main estimation strategies are utilized to test for the effectiveness of sewage treatment plant (STP) construction. First, a simple difference-in-difference model is estimated, where any monitoring station within a set distance downstream of an STP is considered treated, while all other monitoring stations are considered controls. Second, an event-study analysis is conducted for each STP. In this specification, monitoring stations downstream of an STP are compared to monitoring stations upstream both before and after each STP is constructed. Nearly all of the specifications indicate that STP construction has little to no detectable effect on measured pollution levels in either India or China.
+
+** Difference-in-Difference
+The difference-in-difference approach employed here is similar to the methodology used by \citet{greenstone2013}. The estimated model is:
+
+\begin{align} 
+y_{it} = \sum_{s}\left(\beta_1 T_{ist} + \beta_2 T_{ist} t + \beta_3 D_{is} t\right)\mathbf{1}[d(i,s) < \overline{d}] + \alpha_i + \gamma_t + \varepsilon_{it} \label{eq:did} 
+\end{align}
+The outcome variable $y_{it}$ is the log pollution level measured at monitoring station $i$ in year $t$. The treatment variable $T_{ist}$ is equal to one if monitoring station $i$ is downstream of STP $s$ in year $t$, whereas the indicator $D_{ist}$ is equal to one if STP $s$ is ever observed upstream of $i$ in the sample.
+
+The indicator function $\mathbf{1}[\text{\textbullet}]$ filters the treatment variable by downstream distance. Since the predicted effect of an STP on downstream pollution levels diminishes as distance from the STP increases, it is necessary to choose a downstream distance $\overline{d}$ beyond which the STP is predicted to have no effect. In the data, the function $d(i,s)$ is the great-circle distance between monitoring station $i$ and upstream STP $s$. The selection of $\overline{d}$ must be weighed against the geospatial sparseness of the pollution data--small choices for $\overline{d}$ will result in few treated monitoring stations, while large $\overline{d}$ will introduce heterogeneity in the predicted treatment effect for treated monitoring stations nearby and STP compared to those further downstream. For robustness, various bandwidths ($\overline{d} \in \{10km, 25km, 50km\}$) are chosen for each specification.
+
+Monitoring station specific heterogeneity is captured by the fixed effect $\alpha_i$. This term captures all factors local to each monitoring station that are not time varying. The term $\gamma_t$ is a year fixed effect which captures time varying factors that affect all monitoring stations equally, such as weather patterns or macroeconomic conditions.
+
+The primary parameters of interest are $\beta_1$ and $\beta_2$. As the coefficient on the treatment variable $T_{ist}$, the parameter $\beta_1$ captures (the log approximation of) the percentage change in pollution levels that occurs downstream of an STP following its construction. $\beta_2$ accounts for changes in pollution trends that are caused by STPs. Negative estimates of $\beta_1$ and $\beta_2$ would be consistent with a reduction in pollution levels caused by STP construction. 
+
+The term $\beta_3 D_{is}t$ allows for monitoring stations that are downstream of an STP to have different trends then upstream, untreated monitoring stations. Therefore the estimates of $\beta_3$ serve as an explicit test of the "parallel trends assumption" that is common in the difference-in-difference framework.
+
+Standard errors are clustered at the level of the monitoring station and year. This allows for errors to be within each monitoring station and across monitoring stations within each year. The correlation of errors in the true data generating process are more complex then can be captured by a postestimation clustering strategy, however. Errors are likely to be correlated among stations nearby one another along the same river system, but this correlation likely shrinks as downstream distance between stations increases. The choice of estimating monitoring station and year clusters was motivated primarily by a desire to yield conservative estimates of statistical significance. In practice, there appears to be little numerical difference between standard errors clustered at various levels (watershed or state, for instance). Additionally, the statistical inference based on the clustered standard errors is broadly similar to the inference conducted with simple heteroskedastic-robust standard errors. 
+
+Estimation results are reported in tables \ref{tab:india-main}, \ref{tab:india_other}, and \ref{tab:india_other_2} for India, and table \ref{tab:china} for China. For each pollutant, three versions of the model in equation \ref{eq:did} are estimated, each at three different bandwidths.\footnote{In the Chinese data there are no monitoring stations within 10km downstream of any STP, so the effects at this bandwidth cannot be estimated.}
+
+** Event Studies
+
+* Discussion
+** STP Effectiveness
+** Power 
+
+\printbibliography
 
 
-* Local Regressions
-* Power 
 
-* Tables and Figures
+\input{figures/did_india_main.tex} 
 
-#+begin_latex
-\input{figures/did_india_main.tex}
-#+end_latex
-
-#+begin_latex
 \input{figures/did_india_other.tex}
-#+end_latex
 
-#+begin_latex
 \input{figures/did_india_other_b.tex}
-#+end_latex
 
-#+begin_latex
 \input{figures/did_china.tex}
-#+end_latex
+
+\input{figures/event_india_main.tex}
+
+\input{figures/event_india_other.tex}
+
+\input{figures/event_india_other2.tex}
+
+# \input{figures/event_china.tex}
+
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/bod_10.png}
+        \caption{BOD}
+        \label{fig:bod10}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/cod_10.png}
+        \caption{COD}
+        \label{fig:cod10}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/fcoli_10.png}
+        \caption{FColi}
+        \label{fig:fcoli10}
+    \end{subfigure}
+    ~
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/do_10.png}
+        \caption{DO}
+        \label{fig:do10}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/totcoli_10.png}
+        \caption{TColi}
+        \label{fig:totcoli10}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/nitrate_10.png}
+        \caption{Nitrate}
+        \label{fig:nitrate10}
+    \end{subfigure}
+
+    \caption{Event Study ($r = 10km$)}\label{fig:event10}
+\end{figure}
+
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/bod_25.png}
+        \caption{BOD}
+        \label{fig:bod25}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/cod_25.png}
+        \caption{COD}
+        \label{fig:cod25}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/fcoli_25.png}
+        \caption{FColi}
+        \label{fig:fcoli25}
+    \end{subfigure}
+    ~
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/do_25.png}
+        \caption{DO}
+        \label{fig:do25}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/totcoli_25.png}
+        \caption{TColi}
+        \label{fig:totcoli25}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/nitrate_25.png}
+        \caption{Nitrate}
+        \label{fig:nitrate25}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/tss_25.png}
+        \caption{TSS}
+        \label{fig:tss25}
+    \end{subfigure}
+
+    \caption{Event Study ($r = 25km$)}\label{fig:event25}
+\end{figure}
+
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/bod_50.png}
+        \caption{BOD}
+        \label{fig:bod50}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/cod_50.png}
+        \caption{COD}
+        \label{fig:cod50}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/fcoli_50.png}
+        \caption{FColi}
+        \label{fig:fcoli50}
+    \end{subfigure}
+    ~
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/do_50.png}
+        \caption{DO}
+        \label{fig:do50}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/totcoli_50.png}
+        \caption{TColi}
+        \label{fig:totcoli50}
+    \end{subfigure}
+    ~ 
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/nitrate_50.png}
+        \caption{Nitrate}
+        \label{fig:nitrate50}
+    \end{subfigure}
+
+    \begin{subfigure}[b]{0.45\textwidth}
+        \includegraphics[width=\textwidth]{figures/tss_50.png}
+        \caption{TSS}
+        \label{fig:tss50}
+    \end{subfigure}
+
+    \caption{Event Study ($r = 50km$)}\label{fig:event50}
+
+\end{figure}
+
+
+\begin{figure}
+\centering 
+\label{fig:power}
+\includegraphics[width=.75\textwidth]{figures/power.png}
+\caption{Statistical Power, BOD Estimates}
+\end{figure}
+

@@ -1,0 +1,70 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.0 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{greenstone2013}{article}{}
+      \name{author}{2}{}{%
+        {{uniquename=0,uniquepart=base,hash=23e2201fd0a08bee5f8f929d238f6472}{%
+           family={Greenstone},
+           familyi={G\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=58b741f377dc04079500b92dd0f3fbe7}{%
+           family={Hanna},
+           familyi={H\bibinitperiod},
+           given={Rema},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{addd2c610308e10fd5e74f0b1faefced}
+      \strng{fullhash}{addd2c610308e10fd5e74f0b1faefced}
+      \strng{bibnamehash}{addd2c610308e10fd5e74f0b1faefced}
+      \strng{authorbibnamehash}{addd2c610308e10fd5e74f0b1faefced}
+      \strng{authornamehash}{addd2c610308e10fd5e74f0b1faefced}
+      \strng{authorfullhash}{addd2c610308e10fd5e74f0b1faefced}
+      \field{sortinit}{G}
+      \field{sortinithash}{62eb2aa29549e4fdbd3cb154ec5711cb}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Economic Review}
+      \field{month}{10}
+      \field{number}{10}
+      \field{title}{Environmental Regulations, Air and Water Pollution, and Infant Mortality in India}
+      \field{volume}{104}
+      \field{year}{2014}
+      \field{pages}{3038\bibrangedash 72}
+      \range{pages}{35}
+      \verb{doi}
+      \verb 10.1257/aer.104.10.3038
+      \endverb
+      \verb{urlraw}
+      \verb http://www.aeaweb.org/articles?id=10.1257/aer.104.10.3038
+      \endverb
+      \verb{url}
+      \verb http://www.aeaweb.org/articles?id=10.1257/aer.104.10.3038
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
