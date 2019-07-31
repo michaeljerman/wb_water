@@ -36,6 +36,9 @@ Using similar methodology, \citet{auffhammer2011} estimate the effects of gasoli
 The effects of heterogeneous abatement compliance identified in these previous studies are particularly acute in developing countries such as India. The estimation results in this paper suggest considerable heterogeneity across time in abatement effectiveness. Later we present evidence that a lack of operations oversight, as well as capital depreciation, are likely to blame, echoing the types of findings in the existing environmental literature. 
 
 
+* Data
+Data on India's sewage treatment plants comes from the Ministry of Environment and Forests. The analysis to follow measures the effects of STP construction on pollution levels for STPs built in India between 1984 and 2015. There are 440 STPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of STP construction by year in India.
+
 * Empirical Models
 
 Two main estimation strategies are utilized to test for the effectiveness of sewage treatment plant (STP) construction. First, a simple difference-in-difference model is estimated, where any monitoring station within a set distance downstream of an STP is considered treated, while all other monitoring stations are considered controls. Second, an event-study analysis is conducted for each STP. In this specification, monitoring stations downstream of an STP are compared to monitoring stations upstream both before and after each STP is constructed. Nearly all of the specifications indicate that STP construction has little to no detectable effect on measured pollution levels in either India or China.
@@ -99,6 +102,8 @@ Human capital shortcomings are also highlighted. STP operation is generally carr
 
 A more comprehensive investigation in 2013 tells a similar story \citep{nrcd2013}. At that time, 104 STPs built as part of the NRCP were visited by investigators, and fully 28 (27\%) were non-operational or had unsatisfactory performance. The report identifies three areas for improvement: ensuring uninterrupted energy supply, providing more-skilled manpower, and regular maintenance. 
 
+Related issues are observed in China. \citet{zuxin2019} argue that rapid urbanization as out paced wastewater removal infrastructure. Even in cases where STPs are operational and effective, much of the generated wastewater bypasses these plants through old or informal pipes and channels. The authors estimate that a full 1/3 of all wastewater infrastructure in China's cities is ineffective.
+
 ** Power 
 
 There is substantial variation in measured pollution levels at each monitoring station. This variation enters the model as unexplained statistical noise, reducing the power to detect statistically significant effects of STP construction. It is therefore possible that STP construction reduces pollution levels substantially, but we are unable to observe these reductions in the data. 
@@ -113,6 +118,11 @@ A commonly used threshold for power is 80%. Presently, the true effect size woul
 
 \printbibliography
 
+\begin{figure} 
+\centering 
+\includegraphics[width=.75\textwidth]{figures/stp.png}
+\caption{Sewage Treatment Plant Constuction by Year, India} \label{fig:stp}
+\end{figure}
 
 
 \input{figures/did_india_main.tex} 

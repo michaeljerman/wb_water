@@ -378,6 +378,68 @@
       \field{type}{techreport}
       \field{year}{2013}
     \endentry
+    \entry{zuxin2019}{article}{}
+      \name{author}{6}{}{%
+        {{uniquename=0,uniquepart=base,hash=e939bd7f2f334d487a57cc212414bf14}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Zuxin},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=c192742f19141562ab08b13a0d9cf23a}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Jin},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=eb35ac0a5ecfbc65ee76d57a84fbda36}{%
+           family={Yin},
+           familyi={Y\bibinitperiod},
+           given={Hailong},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=8a8de624d5118be2e7c4acdcdacde17c}{%
+           family={Jin},
+           familyi={J\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=067844950567ebe3aa1e9d0defeb0597}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Huaizheng},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{uniquename=0,uniquepart=base,hash=952bd79ef18226de1207bbaf3407c797}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Zhen},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5e065b6a82552c5f3b6a9f6cf1bf3586}
+      \strng{fullhash}{811def7af16422753fbf1cc3f2e15d29}
+      \strng{bibnamehash}{5e065b6a82552c5f3b6a9f6cf1bf3586}
+      \strng{authorbibnamehash}{5e065b6a82552c5f3b6a9f6cf1bf3586}
+      \strng{authornamehash}{5e065b6a82552c5f3b6a9f6cf1bf3586}
+      \strng{authorfullhash}{811def7af16422753fbf1cc3f2e15d29}
+      \field{sortinit}{X}
+      \field{sortinithash}{e90038f30fa4b9ce59606fc8347e3cc7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Sustainability}
+      \field{month}{03}
+      \field{title}{Urban river pollution control in developing countries}
+      \field{volume}{2}
+      \field{year}{2019}
+      \field{pages}{158}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41893-019-0249-7
+      \endverb
+    \endentry
     \entry{indiatoday}{article}{}
       \name{author}{1}{}{%
         {{uniquename=0,uniquepart=base,hash=48b281b4452c06d4ae8187451c728942}{%

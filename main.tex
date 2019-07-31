@@ -1,4 +1,4 @@
-% Created 2019-07-27 Sat 11:15
+% Created 2019-07-31 Wed 09:16
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -37,7 +37,7 @@
 \maketitle
 
 \section{Introduction}
-\label{sec:org81153cc}
+\label{sec:org1248377}
 
 India's waterways are heavily utilized and dangerously polluted. As of 2007, there were just 234 sewage treatment plants in all of India \citep{cpcb2008}. In contrast, the United States has 14,780 sewage treatment plants \citepalias{css}, despite having a quarter of the population. In 2011, India's Ministry of Environment and Forests estimated that existing sewage treatment plants have the capacity to treat less than one third of all municipal sewage. In most cases, untreated sewage is discharged directly into a river or other body of water. 
 
@@ -48,7 +48,7 @@ India's government is aware of the problem and has taken steps to address it. Be
 Despite this popular perception, there has been no systematic study of the effectiveness of any specific policy intervention at the national level. This paper addresses this gap by estimating the effect of new sewage treatment plant (STP) construction on pollution levels in India's rivers. In 1995, over one hundred new STPs were built at various locations around India as part of the National River Conservation Plan (NRCP). We estimate the effect of these STPs on pollution levels using a novel data set of river-monitoring stations in India and China. In a preview of the main results, we find that STP construction has no significant effect on pollution levels.
 
 \section{Previous Literature}
-\label{sec:org2941718}
+\label{sec:orgb3e5b25}
 
 \citet{greenstone2015} highlight the importance of identifying (a) the mechanisms that contribute to high pollution levels in the developing world, and (b) which policy measures are effective at reducing exposure to pollution. They emphasize that pollution abatement depends not only on the marginal willingness to pay for abatement for those who are affected by pollution, but also on the institutional environment that builds and maintains the necessary abatement infrastructure. Large utility gains may go unrealized due to weak institutions; resources may be misallocated to the extent that abatement measures are never undertaken.
 
@@ -63,13 +63,17 @@ Using similar methodology, \citet{auffhammer2011} estimate the effects of gasoli
 The effects of heterogeneous abatement compliance identified in these previous studies are particularly acute in developing countries such as India. The estimation results in this paper suggest considerable heterogeneity across time in abatement effectiveness. Later we present evidence that a lack of operations oversight, as well as capital depreciation, are likely to blame, echoing the types of findings in the existing environmental literature. 
 
 
+\section{Data}
+\label{sec:org862236a}
+Data on India's sewage treatment plants comes from the Ministry of Environment and Forests. The analysis to follow measures the effects of STP construction on pollution levels for STPs built in India between 1984 and 2015. There are 440 STPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of STP construction by year in India.
+
 \section{Empirical Models}
-\label{sec:org244c5d4}
+\label{sec:org7aef2a8}
 
 Two main estimation strategies are utilized to test for the effectiveness of sewage treatment plant (STP) construction. First, a simple difference-in-difference model is estimated, where any monitoring station within a set distance downstream of an STP is considered treated, while all other monitoring stations are considered controls. Second, an event-study analysis is conducted for each STP. In this specification, monitoring stations downstream of an STP are compared to monitoring stations upstream both before and after each STP is constructed. Nearly all of the specifications indicate that STP construction has little to no detectable effect on measured pollution levels in either India or China.
 
 \subsection{Difference-in-Difference}
-\label{sec:org03ec228}
+\label{sec:org07692fd}
 The difference-in-difference approach employed here is similar to the methodology used by \citet{greenstone2013}. The estimated model is:
 
 \begin{align} 
@@ -95,7 +99,7 @@ There is little evidence that suggests STPs have any effect on downstream pollut
 A potential source of bias in the difference-in-difference estimation comes from the downstream effects of pollution abatement. While estimating equation \ref{eq:did} at various levels of \(\overline{d}\) is meant to address this issue somewhat, the sharp binary distinction between treated an untreated monitoring stations is unlikely to hold. Monitoring stations that are coded as controls may be indirectly treated if an STP is open upstream at a distance further than \(\overline{d}\), while monitoring stations on the other side of the cutoff are considered treated even though the expected difference in treatment effects for stations on either side of the cutoff shrinks to zero as the distance from the cutoff point falls. This effect will tend to bias estimates toward zero, perhaps masking the effectiveness of STPs in the data.
 
 \subsection{Event Studies}
-\label{sec:org0588f3d}
+\label{sec:orgdd5bb52}
 
 One way to address the potential bias created by downstream treatment externalities is to conduct an event study, an approach utilized by \citet{keiser2018} using data from the United States. Pollution levels are compared for all monitoring stations within a radius \(r\) (in kilometers) upstream and downstream of a particular STP, with upstream monitoring stations serving as the control and downstream as treated. As \(r\) shrinks to zero, any treatment externalities caused by upstream STPs will affect all monitoring stations within \(r\) equally. In a sense, this approach shifts the unit of observation from the individual monitoring stations to the local region around each STP.
 
@@ -110,9 +114,9 @@ Here the outcome variable \(y_{is\tau}\) is the pollution level at monitoring st
 Results are reported in tables \ref{tab:event_india_main}, \ref{tab:event_india_other}, and \ref{tab:event_india_other2}. The third column for each pollutant represents the unrestricted, preferred model. Once again there is little evidence that STPs reduce measured pollution levels, with the estimated coefficient on the treatment variable being insignificantly different from zero (at the 10\% level) in the preferred specifications. 
 
 \section{Discussion}
-\label{sec:org35eeeb9}
+\label{sec:orgeab32a4}
 \subsection{STP Effectiveness}
-\label{sec:org25c9615}
+\label{sec:org25b53ca}
 
 Only a small percentage of generated wastewater is treated before it is returned to the rivers. As of 2012, sewage treatment capacity in major Indian cities is 31$\backslash$% of generated sewage \citep{kaur2012}. The remaining 69$\backslash$% is released untreated into the environment, either in the form of open latrines or municipal sewage systems that empty directly into a river or lake. This suggests that the effects of STP and other abatement technologies may be too small to measure empirically (something we will return to in the next section), or that the STPs themselves are ineffective at reducing pollution levels.
 
@@ -131,8 +135,10 @@ Human capital shortcomings are also highlighted. STP operation is generally carr
 
 A more comprehensive investigation in 2013 tells a similar story \citep{nrcd2013}. At that time, 104 STPs built as part of the NRCP were visited by investigators, and fully 28 (27$\backslash$%) were non-operational or had unsatisfactory performance. The report identifies three areas for improvement: ensuring uninterrupted energy supply, providing more-skilled manpower, and regular maintenance. 
 
+Related issues are observed in China. \citet{zuxin2019} argue that rapid urbanization as out paced wastewater removal infrastructure. Even in cases where STPs are operational and effective, much of the generated wastewater bypasses these plants through old or informal pipes and channels. The authors estimate that a full 1/3 of all wastewater infrastructure in China's cities is ineffective.
+
 \subsection{Power}
-\label{sec:orge3ca80e}
+\label{sec:org1d4f9eb}
 
 There is substantial variation in measured pollution levels at each monitoring station. This variation enters the model as unexplained statistical noise, reducing the power to detect statistically significant effects of STP construction. It is therefore possible that STP construction reduces pollution levels substantially, but we are unable to observe these reductions in the data. 
 
@@ -146,6 +152,11 @@ A commonly used threshold for power is 80\%. Presently, the true effect size wou
 
 \printbibliography
 
+\begin{figure} 
+\centering 
+\includegraphics[width=.75\textwidth]{figures/stp.png}
+\caption{Sewage Treatment Plant Constuction by Year, India} \label{fig:stp}
+\end{figure}
 
 
 \input{figures/did_india_main.tex} 
