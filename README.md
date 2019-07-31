@@ -5,3 +5,6 @@
 
 ### [Click here to download a summary in html format](./main.html)
 - For viewing tables and figures
+
+### [Click here to download the tables as a pdf](./tables.pdf)
+
