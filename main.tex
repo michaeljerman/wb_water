@@ -65,14 +65,18 @@ The effects of heterogeneous abatement compliance identified in these previous s
 
 \section{Data Sources}
 \label{sec:orge3996d9}
-\subsection{Sewage Treatment Plants in India}
-Data on India's sewage treatment plants comes from the Ministry of Environment and Forests. The analysis to follow measures the effects of STP construction on pollution levels for STPs built in India between 1984 and 2015. There are 440 STPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of STP construction by year in India.
+\subsection{Wastewater Treatment Plants in India}
+Data on India's wastewater treatment plants (WWTP) comes from the Ministry of Environment and Forests. The analysis to follow measures the effects of WWTP construction on pollution levels for WWTPs built in India between 1984 and 2015. There are 440 WWTPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of WWTP construction by year in India.
 
-\subsection{Sewage Treatment Plants in China}
-The directory of wastewater treatment plants is released by the Ministry of Housing and Urban-Rural Development of the People’s Republic of China. It contains information on wastewater treatment plants including names, cities, and initial years of operations. The directory of year 2014 is publicly available on the official website. In the directory, the most recent wastewater treatment plants were opened in 2012. ?? wastewater treatment plants opened from ?? to 2014.
+\subsection{Wastewater Treatment Plants in China}
+The directory of wastewater treatment plants is released by the Ministry of Housing and Urban-Rural Development of the People’s Republic of China. It contains information on WWTPs including names, cities, and initial years of operations. The directory of year 2014 is publicly available on the official website. In the directory, the most recent WWTPs were opened in 2012.
 
-Using the names of cities where those wastewater treatment plants are located, we identify their geolocations at the city level. To do so, we merged the names of cities that have wastewater treatment plants with the shapefile of city-level China administration, and plot geolocations of those cities. ?? out of 344 cities in China have installed wastewater treatment plants. Figure ?? shows those cities.
+Using the names of cities where those WWTPs are located, we identify their geolocations at the city level. To do so, we match the names of cities that have WWTPs with the shapefile of city-level China administration.
 
+\subsection{Water Pollutants in China}
+The China National Environmental Monitoring Centre (CNEMC) records weekly values of ph, Dissolved Oxygen (DO), Chemical Oxygen Demand (Cod), and Ammonia (NH3-N) measured by 148 monitors located at main water sources in China from 2006 to current. We download the historical data from the official website of CNEMC. 
+
+In the weekly report, CNEMC only records the names of monitors. Using geo-coordinates of water monitors provided by Shanghai Qingyue,\footnote{\url{http://data.epmap.org/}}  we identify the geolocations of the 148 monitors through name matching. 
 
 \section{Empirical Models}
 \label{sec:orge98f40d}
