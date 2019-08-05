@@ -1,0 +1,16 @@
+library(tidyverse)
+library(OpenStreetMap)
+library(sf)
+
+stp <- st_read("data/plants.shp")
+stp.df <- read.csv("data/stp_clean.csv")
+
+# Fetch the map
+ind = get_map(location = location, source = "osm")
+
+p <- ggmap(ind) +
+    geom_point(data=stp, aes(x=long, y=lat), color="red") +
+    theme_bw() + xlab("") + ylab("")
+ggsave(filename="figures/stpmap.png", plot=p, width=7, height=7)
+
+
