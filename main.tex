@@ -78,7 +78,12 @@ The directory of wastewater treatment plants is released by the Ministry of Hous
 
 Using the names of cities where those WWTPs are located, we identify their geolocations at the city level. To do so, we match the names of cities that have WWTPs with the shapefile of city-level China administration.
 
-\subsection{Water Pollutants in China}
+\subsection{Water Quality Data for India}
+In India, one agency within the Ministry of Water Resources (Central Water Commission (CWC)) and one agency within the Ministry of Environment, Forests and Climate Change (Central Pollution Control Board (CPCB)) monitor data on ambient water quality throughout the country. Although the CPCB is statutorily mandated to provide guidance in the area of water pollution, CWC also collects data on surface water quality. We compile and harmonize a rich dataset of water pollution measurements along rivers in India collected by these two agencies. 
+In previous work, Greenstone and Hanna (2014) compiled CPCB data on various pollutants measured at each station covering the period from 1986 to 2004. These data also contain information on the geospatial location of each monitoring station. The geospatial information consists of a low-resolution coordinate (accurate to one minute of latitude and longitude—69 miles at the equator) and a brief physical description of the site (for example, the name of the bridge or public beach where the water samples are taken). We used this information in conjunction with Google Maps and OpenStreetMap to pinpoint the exact location of each pollution monitor. We compiled additional water quality data for these stations for the years 2005-2016 data and supplementented this with data for 521 additional stations that were recorded on CPCB ENVIS database for the years 2003-2016. From the CWC, we were able to collect data between the years 1963-2017 along a network of 375 river monitoring stations throughout India. Thus, together, we assembled surface water data covering 1,339 unique geo-referenced stations for the years 1963 to 2017. 
+
+
+\subsection{Water Quality Data for China}
 The China National Environmental Monitoring Centre (CNEMC) records weekly values of ph, Dissolved Oxygen (DO), Chemical Oxygen Demand (COD), and Ammonia (NH$_{3}$-N) measured by 148 monitors located at main water sources in China from 2006 to current. We download the historical data from the official website of CNEMC. 
 
 In the weekly report, CNEMC only records the names of monitors. Using geo-coordinates of water monitors provided by Shanghai Qingyue,\footnote{\url{http://data.epmap.org/}}  we identify the geolocations of the 148 monitors through name matching.
