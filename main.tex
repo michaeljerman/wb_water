@@ -73,7 +73,7 @@ The effects of heterogeneous abatement compliance identified in these previous s
 \section{Data Sources}
 \label{sec:orge3996d9}
 \subsection{Wastewater Treatment Plants in India}
-Data on India's wastewater treatment plants (WWTP) comes from the Ministry of Environment and Forests. The analysis to follow measures the effects of WWTP construction on pollution levels for WWTPs built in India between 1984 and 2015. There are 440 WWTPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of WWTP construction by year in India, and Figure \ref{fig:stpmapIndia} shows locations of WWTP in the country.
+Data on India's wastewater treatment plants (WWTP) comes from the Ministry of Environment and Forests \citep{nrcd2013}. The analysis to follow measures the effects of WWTP construction on pollution levels for WWTPs built in India between 1984 and 2015. There are 440 WWTPs observed over this time frame. Figure \ref{fig:stp} shows the frequency of WWTP construction by year in India, and Figure \ref{fig:stpmapIndia} shows locations of WWTP in the country.
 
 \subsection{Wastewater Treatment Plants in China}
 The directory of wastewater treatment plants is released by the Ministry of Housing and Urban-Rural Development of the People’s Republic of China. It contains information on WWTPs including names, cities, and initial years of operations. The directory of year 2014 is publicly available on the official website\footnote{\url{http://www.mohurd.gov.cn/}}. In the directory, the most recent WWTPs were opened in 2012.
@@ -97,6 +97,8 @@ Wastewater treatment plants are matched to downstream monitoring stations. The u
 \label{sec:orge98f40d}
 
 Two main estimation strategies are utilized to test for the effectiveness of wastewater treatment plant (WWTP) construction. First, a simple difference-in-difference model is estimated, where any monitoring station within a set distance downstream of a WWTP is considered treated, while all other monitoring stations are considered controls. Second, an event-study analysis is conducted for each WWTP. In this specification, monitoring stations downstream of a WWTP are compared to monitoring stations upstream both before and after each WWTP is constructed. Nearly all of the specifications indicate that WWTP construction has little to no detectable effect on measured pollution levels in either India or China.
+
+In all of the following specifications, the estimated effect of wastewater treatment should be interpreted as the average across all treatment plants. Considerable heterogeneity in this treatment likely exists due to unobserved factors, such as river discharge rate, local pollution sources not captured by the wastewater treatment infrastructure, and pollution inflow from nearby tributaries, none of which are observed in the data. 
 
 \subsection{Difference-in-Difference}
 \label{sec:org2b8d24c}
@@ -192,10 +194,23 @@ A commonly used threshold for power is 80\%. Presently, the true effect size wou
 \caption{Location of Wastewater Treatment Plants, India} \label{fig:stpmapIndia}
 \end{figure}
 
+
+\begin{figure} 
+\centering 
+\includegraphics[width=.75\textwidth]{figures/stnmap.png}
+\caption{Location of Pollution Monitoring Stations, India} \label{fig:stnmapIndia}
+\end{figure}
+
 \begin{figure} 
 \centering 
 \includegraphics[width=.75\textwidth]{figures/stpmap_c.png}
 \caption{Location of Wastewater Treatment Plants, China} \label{fig:stpmapChina}
+\end{figure}
+
+\begin{figure} 
+\centering 
+\includegraphics[width=.75\textwidth]{figures/stnmap_c.png}
+\caption{Location of Pollution Monitoring Stations, China} \label{fig:stnmapChina}
 \end{figure}
 
 
