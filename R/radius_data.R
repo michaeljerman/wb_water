@@ -6,7 +6,8 @@ library(pbapply)
 ind_dat_dir <- "data/wb_india/WorldBank_WaterQualityData_India/"
 c_dat_dir <- "data/wb_china/"
 
-df.coord.i <-read.dta13("data/wb_india/wqdata_surfacewater.dta") %>%
+## df.coord.i <-read.dta13("data/wb_india/wqdata_surfacewater.dta") %>%
+df.coord.i <-read.dta13("data/wb_india/wqdata_surfacewater_v2.dta") %>%    
     mutate(stncode = gsub(" ", "_", stncode)) %>% 
     group_by(stncode) %>%
     summarize(lat = latitude_final[1],

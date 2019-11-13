@@ -8,7 +8,8 @@ library(starpolishr)
 ind_dat_dir <- "data/wb_india/WorldBank_WaterQualityData_India/"
 c_dat_dir <- "data/wb_china/"
 
-df.poll.i <-read.dta13("data/wb_india/wqdata_surfacewater.dta") %>%
+## df.poll.i <-read.dta13("data/wb_india/wqdata_surfacewater.dta") %>%
+df.poll.i <-read.dta13("data/wb_india/wqdata_surfacewater_v2.dta") %>%
     mutate(stncode = gsub(" ", "_", stncode)) %>% 
     group_by(stncode, year) %>%
     summarize(bod = mean(bod_mean),
@@ -248,14 +249,6 @@ india_reg_main <- function(d){
 
 india.m.10 <- india_reg_main("10")
 
-gc()
-
-india.m.25 <- india_reg_main("25")
-
-gc()
-
-india.m.50 <- india_reg_main("50")
-
 s10.i <- stargazer(india.m.10,
           title="Difference-in-Difference Estimation Results, India",
           keep = c("treat", "t:T"),
@@ -265,6 +258,11 @@ s10.i <- stargazer(india.m.10,
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
 
+rm(india.m.10)
+gc()
+
+india.m.25 <- india_reg_main("25")
+
 s25.i <- stargazer(india.m.25,
           keep = c("treat", "t:T"),
           no.space=T,
@@ -272,6 +270,12 @@ s25.i <- stargazer(india.m.25,
           keep.stat=c("rsq", "n"),
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
+
+
+rm(india.m.25)
+gc()
+
+india.m.50 <- india_reg_main("50")
 
 s50.i <- stargazer(india.m.50,
           keep = c("treat", "t:T"),
@@ -281,6 +285,8 @@ s50.i <- stargazer(india.m.50,
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
 
+rm(india.m.50)
+gc()
 
 star_panel(s10.i, s25.i, s50.i,
            panel.names=c("$d(i,s) < 10km$", "$d(i,s) < 25km$", "$d(i,s) < 50km$"),
@@ -388,14 +394,6 @@ india_reg_other <- function(d){
 
 india.o.10 <- india_reg_other("10")
 
-gc()
-
-india.o.25 <- india_reg_other("25")
-
-gc()
-
-india.o.50 <- india_reg_other("50")
-
 s10.i <- stargazer(india.o.10[1:6],
           title="Difference-in-Difference Estimation Results, India",
           keep = c("treat", "t:T"),
@@ -405,33 +403,22 @@ s10.i <- stargazer(india.o.10[1:6],
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
 
-s25.i <- stargazer(india.o.25[1:6],
-          keep = c("treat", "t:T"),
-          no.space=T,
-          covariate.labels=c("$T_{ist}$", "$D_{is}\\cdot t$", "$T_{ist}\\cdot t$"),
-          keep.stat=c("rsq", "n"),
-          add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
-                         c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
-
-s50.i <- stargazer(india.o.50[1:6],
-          keep = c("treat", "t:T"),
-          no.space=T,
-          covariate.labels=c("$T_{ist}$", "$D_{is}\\cdot t$", "$T_{ist}\\cdot t$"),
-          keep.stat=c("rsq", "n"),
-          add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
-                         c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
-
-
-star_panel(s10.i, s25.i, s50.i,
-           panel.names=c("$d(i,s) < 10km$", "$d(i,s) < 25km$", "$d(i,s) < 50km$"),
-           panel.label.fontface = "bold") %>%
-    star_notes_tex(note.type="caption", note="All regressions include monitoring station fixed effects. Monitoring station by year standard errors in parentheses.") %>%
-    star_tex_write(file="figures/did_india_other.tex")
-
-
-
 s10.i.b <- stargazer(india.o.10[7:12],
           title="Difference-in-Difference Estimation Results, India",
+          keep = c("treat", "t:T"),
+          no.space=T,
+          covariate.labels=c("$T_{ist}$", "$D_{is}\\cdot t$", "$T_{ist}\\cdot t$"),
+          keep.stat=c("rsq", "n"),
+          add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
+                         c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
+
+
+rm(india.o.10)
+gc()
+
+india.o.25 <- india_reg_other("25")
+
+s25.i <- stargazer(india.o.25[1:6],
           keep = c("treat", "t:T"),
           no.space=T,
           covariate.labels=c("$T_{ist}$", "$D_{is}\\cdot t$", "$T_{ist}\\cdot t$"),
@@ -447,6 +434,19 @@ s25.i.b <- stargazer(india.o.25[7:12],
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
 
+rm(india.o.25)
+gc()
+
+india.o.50 <- india_reg_other("50")
+
+s50.i <- stargazer(india.o.50[1:6],
+          keep = c("treat", "t:T"),
+          no.space=T,
+          covariate.labels=c("$T_{ist}$", "$D_{is}\\cdot t$", "$T_{ist}\\cdot t$"),
+          keep.stat=c("rsq", "n"),
+          add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
+                         c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
+
 s50.i.b <- stargazer(india.o.50[7:12],
           keep = c("treat", "t:T"),
           no.space=T,
@@ -454,6 +454,21 @@ s50.i.b <- stargazer(india.o.50[7:12],
           keep.stat=c("rsq", "n"),
           add.lines=list(c("Year Fixed Effects", rep(c("Yes", "Yes", "No"), 3)),
                          c("Station Specific Trends", rep(c("No", "No", "Yes"), 3))))
+
+rm(india.0.50)
+gc()
+
+
+star_panel(s10.i, s25.i, s50.i,
+           panel.names=c("$d(i,s) < 10km$", "$d(i,s) < 25km$", "$d(i,s) < 50km$"),
+           panel.label.fontface = "bold") %>%
+    star_notes_tex(note.type="caption", note="All regressions include monitoring station fixed effects. Monitoring station by year standard errors in parentheses.") %>%
+    star_tex_write(file="figures/did_india_other.tex")
+
+
+
+
+
 
 
 star_panel(s10.i.b, s25.i.b, s50.i.b,

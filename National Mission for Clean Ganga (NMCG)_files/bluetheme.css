@@ -1,0 +1,656 @@
+﻿
+/* Blue Css - Color*/
+
+/*------------------------------------------Common classes------------------------------------------------------------------------------*/
+body {
+	background:url(../images/headblue.JPG) top;
+       
+	
+}
+
+
+
+#wrapper {
+	/*background:url(../images/templatemo_body.jpg) top no-repeat;
+	overflow: hidden;*/
+}
+.acc_row {
+	background:url(../images/top_bg.jpg) top repeat-x;
+}
+input {
+	color: #000000;
+}
+/*------------------------------------------Accessibility Bar------------------------------------------------------------------------------*/
+
+.acc_options ul li a {
+	color:#07064e;
+	background:url(../images/sep.png) right center no-repeat;
+}
+.acc_options ul li a:hover {
+	color:#922125;
+}
+.search form input.txt {
+	border:#8d8989 1px solid !important;
+	color:#000;
+}
+/*.buttondcr1 { background:url(../images/decrease.png) no-repeat scroll left top transparent; }
+*//*.buttondcr2 { background:url(../images/normal.png) no-repeat scroll left top transparent; }
+.buttondcr3 { background:url(../images/increase.png) no-repeat scroll left top transparent; }*/
+.google_search {
+	background: none repeat scroll 0 0 #dedede;
+	border: 1px dotted #b4b4b4;
+}
+.google_search input.txt1 {
+	border: 1px solid #c0c0c0;
+	color: #000000;
+}
+.google_search input.img1 {
+	color:#ffffff;
+}
+/*------------------------------------------Header------------------------------------------------------------------------------*/
+.logo_row {
+	background:url(../images/) right top no-repeat ;
+}
+/*.satyamev {
+	background:url(../images/satyamev_jayate.png) left top no-repeat;
+}*/
+.logo h1 {
+	background:url(../images/) left top no-repeat;
+}
+.logoh h1 {
+	background:url(../images/) left top no-repeat;
+}
+/*------------------------------------------Left column classes------------------------------------------*/
+
+.marquee {
+/*	background:#f3f3f3;*/
+	border:1px solid #a2282c;
+}
+.marquee .m_bg {
+	background:url(../images/marquee_headingbg.png) left top repeat-x #8b1a1e;
+	color:#ffffff;
+}
+
+#nav-left li {
+	background:url(../images/red_bullet.png) no-repeat 4px 10px;
+	border-bottom:1px solid #ffffff;
+}
+#nav-left a {
+	color: #fff;
+}
+#nav-left a:hover, #nav-left a:focus {
+	color: #000;
+}
+#nav-left ul ul li a {
+	background:#e7e7e7;
+}
+#nav-left ul {
+	background:#c63b40;
+	border: 1px solid #fff;
+}
+#nav-left ul li {
+	background:url(../images/left_menu_arrow.png) no-repeat 4px 12px;
+}
+#nav-left ul li a:hover { /*background:#94CDF7;*/
+}
+#nav-left ul a:hover, #nav-left ul a:focus { /*background:#94CDF7;*/
+}
+/*-----------------------------------------------------------------Feature Content Area----------------------------------------------------------------*/
+
+
+.featureImageArea {
+}
+.featureImage {
+	color:#fff !important;
+	width:100%;
+}
+.featureImage .description {
+	color: #333333;
+}
+.playstop .view5 a {
+	color: #ffffff;
+}
+.playstop .view5 a:hover {
+	color:#ffffff;
+}
+.featureIndexDots a {
+	color:#fbd3d3 !important;
+}
+.featureIndexDots .featureIndexOn a {
+	color:#a21b18 !important;
+}
+.featureContentStatic {
+	color: #FFF !important;
+}
+/*.featureImage1 { background:url(../images/img_01.jpg) left top no-repeat; }
+.featureImage2 { background:url(../images/img_01.jpg) left top no-repeat; }
+.featureImage3 { background:url(../images/img_01.jpg) left top no-repeat; }
+.featureImage4 { background:url(../images/img_01.jpg) left top no-repeat; }
+.featureImage5 { background:url(../images/img_01.jpg) left top no-repeat; }
+*/
+
+/*------------------------------------------Footer Section------------------------------------------------------------------------------*/
+.footer {
+	background:url(../images/) left top repeat-x #006699;
+	text-align:center;
+
+}
+#footer1 {
+	background:url(../images/) left top repeat-x #006699;
+	text-align:center;
+	padding:600px;
+
+}
+.ftr_left ul{
+text-align:center;
+margin-left:200px;
+
+}
+.ftr_left ul li a {
+	color:#000000;
+	background:url(../images/) right 4px no-repeat;
+}
+.ftr_left ul li a:hover {
+	color:#BB2200;
+}
+.ftr_left ul li span {
+	color:#000000;
+}
+.small1 {
+	color:#ffffff;
+}
+.small2 {
+	color:#7a0509;
+}
+.small3 {
+	color:#7a0509;
+}
+/*-----------------------------------------------------------------Tabbed Panel Area----------------------------------------------------------------*/
+
+ul#countrytabs {
+	background:url(../images/) left top #006699 repeat-x;
+	border-bottom:2px solid #b3777a;
+}
+.tab_panel_description {
+	border-right:1px solid #b3777a;
+	border-left:1px solid #b3777a;
+	border-bottom:1px solid #b3777a;
+}
+.tab_panel_description ul li {
+	border-bottom:1px dotted #cccccc;
+}
+.tab_panel_description ul li a {
+	color:#9f282c;
+	background:url(../images/red_bullet1.png) left 8px no-repeat;
+}
+.tab_panel_description ul li a:hover {
+	color:#000000;
+}
+.buttons a, .read_more a {
+	color:#bb2200;
+}
+.buttons a:hover, .read_more a:hover {
+	color:#bb2200;
+}
+.buttons1 a, .read_more a {
+	color:#bb2200;
+}
+.buttons1 a:hover, .read_more a:hover {
+	color:#bb2200;
+}
+.shadetabs li a {
+	color: #fff;
+}
+.shadetabs li a:visited {
+	color: #fff;
+}
+.shadetabs li a:hover {
+	color: #fff;
+}
+.shadetabs li a.selected {
+	background:url(../images/tabbed_panel_gray.png) left top repeat-x #ededed;
+	border-right:1px solid #b3777a!important;
+	border-left:1px solid #b3777a!important;
+	border-top:1px solid #b3777a!important;
+	color:#bb2200;
+}
+/*-----------------------------------------------------------------Carousel Container----------------------------------------------------------------*/
+
+#carousel_container {
+	border:1px solid #b3777a;
+	background:#fceeef;
+}
+/*--------------------------------------------------------------------------Breadcrum---------------------------------------------------------------------*/
+.breadcrum {
+	background:url(../images/breadcrum_bg.jpg) left top repeat-x #e7e7e7;
+	border:1px solid #dddedf;
+	color:#000000;
+}
+.breadcrum a {
+	color:#BB2200;
+}
+.breadcrum a:hover {
+	color:#000000;
+}
+/*--------------------------------------------------------------------------Content-area----------------------------------------------------------------------*/ 
+.content-area {
+	border: 1px solid #cccccc;
+}
+.content-area-head-holder {
+	background:url(../images/content-area-head-holder-bg.png) left top repeat-x #fdc0c3;
+	border-bottom:1px solid #831116;
+}
+.content-area-heading h2 {
+	color:#831116;
+}
+.content-content p {
+	color:#1b1b1b;
+}
+.print1 {
+	background: url("../images/print_icon.png") no-repeat scroll right 50% transparent;
+	color:#000000;
+}
+/*ul ul*/
+.content-content ul li {
+	background: url("../images/red_bullet1.png") no-repeat scroll 0 7px transparent;
+}
+.content-content ul li a {
+	color:#1b1b1b;
+}
+/*ol ul*/
+
+.content-content ol li a {
+	color:#1b1b1b;
+}
+/*tables*/
+.content-content table {
+	border: 2px solid #CCCCCC;
+}
+.content-content table th {
+	background:#a4c057;
+	background:url(../images/table_bg.png) left top repeat-x #fed8da;
+	border-right: 2px solid #CCCCCC;
+	border-bottom: 2px solid #831116;
+	color:#831116;
+}
+.content-content table td {
+	border-right: 2px solid #CCCCCC;
+	border-bottom: 2px solid #CCCCCC;
+}
+.content-content table td a {
+	color:#831116;
+}
+.content-content table td a:hover {
+	color:#1b1b1b;
+}
+.content-content table tr.even {
+	background:#e9e9e9;
+}/*Gray color*/
+.content-content table tr.odd {
+	background:#f2f9fd;
+}/*Blue color*/
+/*--------------------------------------------------- Accordion Menu Slider Div css -------------------------------------------------------------------*/
+
+/*#Accordion_menu{width:219px; height:650px; margin:0px 5px 5px 0; float:left;}*/
+.nav-left-bg-inner {
+	background:#ffeced;
+	border: 1px solid #9b0d0d;
+}
+.menu_head {
+	background:url(../images/accordian_bg.png) left top repeat-x #831115;
+	border-bottom:1px dotted #9b0d0d;
+	border-top:1px dotted #9b0d0d;
+	color:#fff;
+}
+.menu_head a {
+	color:#fff;
+}
+.big_bullet {
+	background: url("../images/main_bullet.png") no-repeat scroll left 2px transparent;
+}
+.menu_body .top {
+	background: url("../images/sidebox-background_top.gif") no-repeat;
+}
+.menu_body .contents {
+	background: url("../images/sidebox-background-main.gif") repeat-y;
+	width:auto;
+}
+.menu_body .bottom {
+	background: url("../images/sidebox-background-bottom.gif") no-repeat;
+}
+#navigation li {
+	border: 1px #ffeced dotted;
+	background: url("../images/bullet1.png") no-repeat 0.5em 11px;
+}
+#navigation a {
+	color: #831116;
+}
+#navigation a:hover {
+	color:#000000;
+}
+#navigation li:hover {
+	border: 1px #831116 dotted;
+	color:#000000;
+	background-color:#ffc8cc;
+}
+#navigation li a.active {
+	color:#000000;
+	font-weight:bold;
+}
+li:hover .sub-level {
+	background: #999;
+	border: #fff solid;
+}
+/*---------------------------------Second Level---------------------------------------------------*/
+#navigation .sub-level {
+	background: #ffeced;
+	border:1px #9b0d0d solid;
+}
+/*---------------------------------Third Level---------------------------------------------------*/
+#navigation .sub-level .sub-level {
+	background: #fbf9f7;
+	border:1px #ddd3b2 solid;
+}
+/*-------------------------------------------------------------------------------Archive Section Css------------------------------------------------------------------------*/
+
+.pending_bill_area1 {
+	background: none repeat scroll 0 0 #DEDEDE;
+	border: 1px dotted #B4B4B4;
+}
+.bl_archive_row label {
+	color:#831116;
+}
+.bl_archive_row select {
+	border: 1px solid #CCCCCC;
+}
+.bl_archive_row1 label {
+	color: #831116;
+}
+.bl_archive_row2 label {
+	color: #831116;
+}
+.bl_archive_row1 input, .bl_archive_row2 input {
+	border: 1px solid #CCCCCC;
+}
+.bill_block_row3 input {
+	background: none repeat scroll 0 0 #831116;
+	border: 1px solid #9b0d0d;
+	color: #FFFFFF;
+}
+/*-------------------------------------------------------------------------------Form Css------------------------------------------------------------------------*/ 
+ 
+label {
+	color:#1b1b1b;
+}
+textarea {
+	border:1px solid #cccccc;
+	color:#1b1b1b;
+}
+input.submit {
+	color:#ffffff;
+	background:#006699;
+}
+legend {
+	border:1px solid #cccccc;
+}
+.msg {
+	background-color: #FFF4C2;
+	border: 1px solid #FFCC33;
+}
+.error {
+	background-color: #faeded;
+	border: 1px solid #d1abab;
+	color:#900d0d;
+}
+/*-------------------------------------------------------------------------------Sitemap Css------------------------------------------------------------------------*/ 
+
+
+.content-content-sitemap h2 {
+	background:#eeeeee;
+	border-bottom:1px solid #cccccc;
+}
+.content-content-sitemap ul li {
+	background: url("../images/red_bullet1.png") no-repeat scroll 0 7px transparent;
+}
+.content-content-sitemap ul li a {
+	color:#1b1b1b;
+}
+.nos {
+	background-color: #FEEF58;
+	border-bottom: 5px solid #CC6666;
+	color: #000000;
+	font-size: 80%;
+	line-height: 18px;
+	padding: 5px;
+	text-align: center;
+}
+.content-content p a {
+	color:#831116;
+	text-decoration:none;
+}
+.content-content p a:hover {
+	text-decoration:underline;
+	color:#000;
+}
+/*
+.left_coloumn { float:left; width:17%; min-height:359px; background:url(../images/left_col_bg.png) left top repeat-x #aed8f5; border:1px solid #a6c4dc; }
+.left_coloumn ul li { list-style-type:none; border-bottom:1px solid #337ab1; position:relative; width:100%;}
+.left_coloumn ul { margin:10px; }
+.left_coloumn ul li a { color:#0664aa; text-decoration:none; font-size:80%; display:block; background:url(../images/red_bullet.png) left 9px no-repeat; padding:5px 6px 5px 16px; }
+.left_coloumn ul li a:hover { color:#000000; text-decoration:underline; }
+.left_coloumn ul li.last { border-bottom:none; }
+
+.left_coloumn ul li ul li{ margin: 0; padding: 0; position:relative;}
+.left_coloumn ul li ul { background:#e7e7e7; position: absolute; top:-10px; width: 180px; z-index:100000000; left:195px; }
+.left_coloumn li:hover > ul, .left_coloumn li.hover > ul, .left_coloumn a:focus + ul, .left_coloumn .hover a:focus { margin-left: 2px; }
+.left_coloumn ul ul, #nav-left *:hover ul ul, .left_coloumn .hover ul ul { margin-left: -9999px; }
+
+
+
+.content table { border-left:1px solid #666666; border-top:1px solid #666666; }
+.content table th { background:#006699; color:#ffffff; border-right:1px solid #666666; }
+.content table td { border-right:1px solid #666666; border-bottom:1px solid #666666; }
+.content table td a { color:#006699; }
+.content table td a:hover { color:#000000; }
+.content table tr.even{ background:#e0e9d0;}
+.content table tr.odd{ background:#eeeeee;}
+
+*/
+
+.nav-left-bg {
+	background:url(../images/) left top repeat-x #800e12;
+	border:1px solid #9b0d0d;
+}
+#menu LI {background:url(../images/) no-repeat 4px 9px; }
+
+.nav-left-bg ul li ul li {background:url (../images/) no-repeat scroll 4px 12px transparent!important;}
+
+#menu LI UL, #menu LI UL LI UL {
+	border:1px solid #FFFFFF;
+	color:#0664AA;
+	background-color:#006699 !important; 
+}
+ul#menu li a {color:#FFFFFF;}
+
+#menu A {
+	
+	color:#FFFFFF;
+}
+
+#menu LI {border-bottom:1px solid #fff;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.........................................................................................*/
+
+.navigation_a { background: url("../images/") repeat-x scroll left top #82CAFA; height: 40px; margin-top: 0px; width: 100%; z-index:100000; position:relative; }
+.navigation_a li { list-style-type: none; margin: 0; }
+.topLinks { width:100%; clear: both; float: right; height:40px;}
+#TJK_dropDownMenu, #TJK_dropDownMenu * { margin: 10; padding: 10; z-index:1;}
+/* "Master" UL (the whole Menu) */
+#TJK_dropDownMenu { position:relative; width: 100%; font-size: 90%;  display: inline; margin:0px; padding:0px; }
+/* All LIs */
+#TJK_dropDownMenu li { position: relative; float: left; background: url(../images/) no-repeat scroll right top transparent; text-align:center; /*width:11%;*/}
+#TJK_dropDownMenu li.last { background:none; }
+/* All anchors */
+#TJK_dropDownMenu li a { display: block; padding:14px 0px; text-decoration: none; color:#ffffff; font-size:85%; font-weight:bold; line-height:14px;}
+#TJK_dropDownMenu li a:hover { background:url(../images/) repeat-x left top; display: block; padding:14px 0px; text-decoration: none; color:#fff; }
+.navigation li.active5 { background:url(../images/) repeat-x left top; }
+/* sub-menu LIs */
+/*ul#TJK_dropDownMenu li:hover{background:url(../images/nav-over.jpg) repeat-x left top; display: block;}hovering on main menus - by kg*/
+#TJK_dropDownMenu li ul li {border-left: 0;  border-bottom: 1px solid #fff; width: 180px; position: relative !important; /* ie Mac */ /*line-height: 0.2em;*/ background: #4682B4; text-align:left; display:block; }
+#TJK_dropDownMenu li ul li.different_width{width: 180px!important;}
+#TJK_dropDownMenu li#Link8 ul li { width: 265px;}
+#TJK_dropDownMenu li#Link9 ul li { width: 123px;}
+/* sub-menu Anchors */
+#TJK_dropDownMenu li#Link1 ul li a, #TJK_dropDownMenu li#Link2 ul li a, #TJK_dropDownMenu li#Link3 ul li a, #TJK_dropDownMenu li#Link4 ul li a, #TJK_dropDownMenu li#Link5 ul li a, #TJK_dropDownMenu li#Link6 ul li a, #TJK_dropDownMenu li#Link7 ul li a, #TJK_dropDownMenu li#Link8 ul li a, #TJK_dropDownMenu li#Link9 ul li a, #TJK_dropDownMenu li#Link10 ul li a, #TJK_dropDownMenu li#Link11 ul li a, #TJK_dropDownMenu li#Link12 ul li a, #TJK_dropDownMenu li#Link13 ul li a, #TJK_dropDownMenu li#Link14 ul li a, #TJK_dropDownMenu li#Link15 ul li a, #TJK_dropDownMenu li#Link16 ul li a, #TJK_dropDownMenu li#Link17 ul li a, #TJK_dropDownMenu li#Link18 ul li a {/**/ font-weight: normal; float: none; padding: 4px 6px; background: none; font: 11px/15px; }
+/* sub-menu ULs */
+#TJK_dropDownMenu li ul, #TJK_dropDownMenu li ul li#Link2-1 ul { width: 100% !important;/* leaves room for padding */ position: absolute; height: auto; display: none; left: 0; font-size: 95%; padding-top:3px; margin:0px; padding:0px; }
+#TJK_dropDownMenu li ul li#Link2-1 ul { }
+
+#TJK_dropDownMenu li#Link1 { z-index:9; border-left: 0; text-align: center; width:8%;}
+#TJK_dropDownMenu li#Link2 { z-index:8; width:8%;}
+#TJK_dropDownMenu li#Link3 { z-index:7; width:8%;}
+#TJK_dropDownMenu li#Link4 { z-index:6; text-align: center; width:11%;}
+#TJK_dropDownMenu li#Link5 { z-index:5; width:14.5%;}
+#TJK_dropDownMenu li#Link6 { z-index:4; width:14.5%;}
+#TJK_dropDownMenu li#Link7 { z-index:3; width:8%;}
+#TJK_dropDownMenu li#Link8 { z-index:2; width:14.5%;}
+#TJK_dropDownMenu li#Link9 { z-index:1; width:10%;}
+
+
+#TJK_dropDownMenu li#Link10 { z-index:9; border-left: 0; text-align: center; }
+#TJK_dropDownMenu li#Link11 { z-index:8; border-left: 0; }
+#TJK_dropDownMenu li#Link12 { z-index:7; border-left: 0; }
+#TJK_dropDownMenu li#Link13 { z-index:6; text-align: center; border-left: 0; }
+#TJK_dropDownMenu li#Link14 { z-index:5; border-left: 0; }
+#TJK_dropDownMenu li#Link15 { z-index:4; border-left: 0; }
+#TJK_dropDownMenu li#Link16 { z-index:3; border-left: 0; }
+#TJK_dropDownMenu li#Link17 { z-index:2; border-left: 0; }
+#TJK_dropDownMenu li#Link18 { z-index:1; border-left: 0; }
+#TJK_dropDownMenu li ul li span { padding: 3px 10px; display: block; color: #000000; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 span { background: none; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 a { background: url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a { background: none; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 a:hover, #TJK_dropDownMenu li#Link2 ul li#Link2-1 a:active, #TJK_dropDownMenu li#Link2 ul li#Link2-1 a:focus { color: #000000; background: #4d8fc0 url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:hover, #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active, #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus { background: #4276b2; }
+#TJK_dropDownMenu li:hover ul, #TJK_dropDownMenu li.msieFix ul { display: block; z-index: 10; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1:hover ul, #TJK_dropDownMenu li#Link2 ul li#Link2-1:active ul, #TJK_dropDownMenu li#Link2 ul li#Link2-1:focus ul, #TJK_dropDownMenu li#Link2 .msieFix ul li.msieFix ul { display: block; z-index: 10; left: 180px; top: 0 !important; }
+#TJK_dropDownMenu li#Link1 ul li a:hover, #TJK_dropDownMenu li#Link1 ul li a:active, #TJK_dropDownMenu li#Link1 ul li a:focus, #TJK_dropDownMenu li#Link2 ul li a:hover, #TJK_dropDownMenu li#Link2 ul li a:active, #TJK_dropDownMenu li#Link2 ul li a:focus, #TJK_dropDownMenu li#Link3 ul li a:hover, #TJK_dropDownMenu li#Link3 ul li a:active, #TJK_dropDownMenu li#Link3 ul li a:focus, #TJK_dropDownMenu li#Link4 ul li a:hover, #TJK_dropDownMenu li#Link4 ul li a:active, #TJK_dropDownMenu li#Link4 ul li a:focus, #TJK_dropDownMenu li#Link5 ul li a:hover, #TJK_dropDownMenu li#Link5 ul li a:active, #TJK_dropDownMenu li#Link5 ul li a:focus, #TJK_dropDownMenu li#Link6 ul li a:hover, #TJK_dropDownMenu li#Link6 ul li a:active, #TJK_dropDownMenu li#Link6 ul li a:focus, #TJK_dropDownMenu li#Link7 ul li a:hover, #TJK_dropDownMenu li#Link7 ul li a:active, #TJK_dropDownMenu li#Link7 ul li a:focus, /*#TJK_dropDownMenu li#Link8 ul li a:hover,
+#TJK_dropDownMenu li#Link8 ul li a:active,
+#TJK_dropDownMenu li#Link8 ul li a:focus,
+
+
+Change*/
+#TJK_dropDownMenu li#Link9 ul li a:hover, #TJK_dropDownMenu li#Link9 ul li a:active, #TJK_dropDownMenu li#Link9 ul li a:focus /*Change*/ { background: #d53f45; color: #fff; }
+/*Change 4 hindi*/
+/*Start*/
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 span { background: none; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 a { background: url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a { background: none; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 a:hover, #TJK_dropDownMenu li#Link11 ul li#Link11-1 a:active, #TJK_dropDownMenu li#Link11 ul li#Link11-1 a:focus { color: #fff; background: #044676 url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:hover, #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active, #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus { background: #044676; }
+#TJK_dropDownMenu li:hover ul, #TJK_dropDownMenu li.msieFix ul { display: block; z-index: 10; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1:hover ul, #TJK_dropDownMenu li#Link11 ul li#Link11-1:active ul, #TJK_dropDownMenu li#Link11 ul li#Link11-1:focus ul, #TJK_dropDownMenu li#Link11 .msieFix ul li.msieFix ul { display: block; z-index: 10; left: 180px; top: 0 !important; }
+#TJK_dropDownMenu li#Link10 ul li a:hover, #TJK_dropDownMenu li#Link10 ul li a:active, #TJK_dropDownMenu li#Link10 ul li a:focus, #TJK_dropDownMenu li#Link11 ul li a:hover, #TJK_dropDownMenu li#Link11 ul li a:active, #TJK_dropDownMenu li#Link11 ul li a:focus, #TJK_dropDownMenu li#Link12 ul li a:hover, #TJK_dropDownMenu li#Link12 ul li a:active, #TJK_dropDownMenu li#Link12 ul li a:focus, #TJK_dropDownMenu li#Link13 ul li a:hover, #TJK_dropDownMenu li#Link13 ul li a:active, #TJK_dropDownMenu li#Link13 ul li a:focus, #TJK_dropDownMenu li#Link14 ul li a:hover, #TJK_dropDownMenu li#Link14 ul li a:active, #TJK_dropDownMenu li#Link14 ul li a:focus, #TJK_dropDownMenu li#Link15 ul li a:hover, #TJK_dropDownMenu li#Link15 ul li a:active, #TJK_dropDownMenu li#Link15 ul li a:focus, #TJK_dropDownMenu li#Link18 ul li a:hover, #TJK_dropDownMenu li#Link18 ul li a:active, #TJK_dropDownMenu li#Link18 ul li a:focus { background: #044676; color: #ffffff; }
+
+/*#TJK_dropDownMenu li#Link1 a, #TJK_dropDownMenu li#Link4 a { background: none; }*/
+#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus { color: #fff;/*background: #FFFFFF url('../images/down_arrow2.gif') no-repeat 95% 8px;*/ }
+#TJK_dropDownMenu li#Link1 a:hover, #TJK_dropDownMenu li#Link1 a:active, #TJK_dropDownMenu li#Link1 a:focus, #TJK_dropDownMenu li#Link4 a:hover, #TJK_dropDownMenu li#Link4 a:active, #TJK_dropDownMenu li#Link4 a:focus { color: #000000;  /*background: #FFFFFF;*/ }
+.Link1 #TJK_dropDownMenu li#Link1 a, .Link2 #TJK_dropDownMenu li#Link2 a, .Link3 #TJK_dropDownMenu li#Link3 a, .Link4 #TJK_dropDownMenu li#Link4 a, .Link5 #TJK_dropDownMenu li#Link5 a, .Link6 #TJK_dropDownMenu li#Link6 a {/*color: #ffffff;*/ }
+.Link1 #TJK_dropDownMenu li#Link1 ul, .Link2 #TJK_dropDownMenu li#Link2 ul, .Link3 #TJK_dropDownMenu li#Link3 ul, .Link4 #TJK_dropDownMenu li#Link4 ul, .Link5 #TJK_dropDownMenu li#Link5 ul, .Link6 #TJK_dropDownMenu li#Link6 ul, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul,
+.Link8 #TJK_dropDownMenu li#Link8 ul,
+*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul { display: block; top:-1000px; text-align:center; }
+/* "trigger" and "msieFix" classes */
+#TJK_dropDownMenu li.msieFix a { }
+/* last nested UL. keeping it in
+#TJK_dropDownMenu li#Link6 ul {left:-2.3em !important;}*/
+
+/* If JS is OFF we need to style the links in the sub-menu of the current page     */
+/* so they are accessible to keyboard users. Using a class on each link would let  */
+/* us stick each link in the same place, but we would have to plug a lot of        */
+/* attributes in the markup and many rules here, so...                             */
+.Link1 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link1 #TJK_dropDownMenu li#Link1 ul li a:active, .Link2 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li a:active, .Link3 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link3 #TJK_dropDownMenu li#Link3 ul li a:active, .Link4 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link4 #TJK_dropDownMenu li#Link4 ul li a:active, .Link5 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link5 #TJK_dropDownMenu li#Link5 ul li a:active, .Link6 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link6 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active, 
+change*/ .Link9 #TJK_dropDownMenu li#Link8 ul li a:focus, .Link9 #TJK_dropDownMenu li#Link8 ul li a:active, /*change*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active { position:absolute !important; top:1028px !important; }
+/* IF JS IS ON we need to reset the rules that let keyboard users access the sub-menu on the page */
+.Link1 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link1 #TJK_dropDownMenu li#Link1 ul li a:active, .Link2 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li a:active, .Link3 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link3 #TJK_dropDownMenu li#Link3 ul li a:active, .Link4 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link4 #TJK_dropDownMenu li#Link4 ul li a:active, .Link5 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link5 #TJK_dropDownMenu li#Link5 ul li a:active, .Link6 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link6 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active,
+change*/ .Link9 #TJK_dropDownMenu li#Link9 ul li a:focus, .Link9 #TJK_dropDownMenu li#Link9 ul li a:active, /*change*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active { position:relative !important; top:0 !important; }
+/*Change 4 Hindi*/
+
+
+/*Start*/
+/*#TJK_dropDownMenu li#Link10 a,
+#TJK_dropDownMenu li#Link13 a {background: none;}*/
+
+#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus {color: #000;} /* 31 may 2012 */
+
+/*#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus { color: #fff;background: #FFFFFF url('../images/down_arrow2.gif') no-repeat 95% 8px; }*/
+
+
+/*#TJK_dropDownMenu li#Link10 a:hover,
+#TJK_dropDownMenu li#Link10 a:active,
+#TJK_dropDownMenu li#Link10 a:focus, 
+#TJK_dropDownMenu li#Link13 a:hover,
+#TJK_dropDownMenu li#Link13 a:active,
+#TJK_dropDownMenu li#Link13 a:focus 
+{color: #fff;  background: #FFFFFF;}*/
+
+.Link10 #TJK_dropDownMenu li#Link10 a, .Link11 #TJK_dropDownMenu li#Link11 a, .Link12 #TJK_dropDownMenu li#Link12 a, .Link13 #TJK_dropDownMenu li#Link13 a, .Link14 #TJK_dropDownMenu li#Link14 a, .Link15 #TJK_dropDownMenu li#Link15 a { color: #ffffff; }
+.Link1 #TJK_dropDownMenu li#Link10 ul, .Link2 #TJK_dropDownMenu li#Link11 ul, .Link3 #TJK_dropDownMenu li#Link12 ul, .Link4 #TJK_dropDownMenu li#Link13 ul, .Link5 #TJK_dropDownMenu li#Link14 ul, .Link6 #TJK_dropDownMenu li#Link15 ul, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul,
+.Link8 #TJK_dropDownMenu li#Link8 ul,
+*/ .Link2 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul { display: block; top:-1000px; }
+/* "trigger" and "msieFix" classes */
+#TJK_dropDownMenu li.msieFix a { }
+/* last nested UL. keeping it in
+#TJK_dropDownMenu li#Link6 ul {left:-2.3em !important;}*/
+
+/* If JS is OFF we need to style the links in the sub-menu of the current page     */
+/* so they are accessible to keyboard users. Using a class on each link would let  */
+/* us stick each link in the same place, but we would have to plug a lot of        */
+/* attributes in the markup and many rules here, so...                             */
+.Link10 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link10 #TJK_dropDownMenu li#Link1 ul li a:active, .Link11 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link2 ul li a:active, .Link12 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link12 #TJK_dropDownMenu li#Link3 ul li a:active, .Link13 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link13 #TJK_dropDownMenu li#Link4 ul li a:active, .Link14 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link14 #TJK_dropDownMenu li#Link5 ul li a:active, .Link15 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link15 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active, 
+change*/ .Link18 #TJK_dropDownMenu li#Link18 ul li a:focus, .Link18 #TJK_dropDownMenu li#Link18 ul li a:active, /*change*/ .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active { position:absolute !important; top:1028px !important; }
+/* IF JS IS ON we need to reset the rules that let keyboard users access the sub-menu on the page */
+.Link10 #TJK_dropDownMenu li#Link10 ul li a:focus, .Link10 #TJK_dropDownMenu li#Link10 ul li a:active, .Link11 #TJK_dropDownMenu li#Link11 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li a:active, .Link12 #TJK_dropDownMenu li#Link12 ul li a:focus, .Link12 #TJK_dropDownMenu li#Link12 ul li a:active, .Link13 #TJK_dropDownMenu li#Link13 ul li a:focus, .Link13 #TJK_dropDownMenu li#Link13 ul li a:active, .Link14 #TJK_dropDownMenu li#Link14 ul li a:focus, .Link14 #TJK_dropDownMenu li#Link14 ul li a:active, .Link15 #TJK_dropDownMenu li#Link15 ul li a:focus, .Link15 #TJK_dropDownMenu li#Link15 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active,
+change*/ .Link18 #TJK_dropDownMenu li#Link18 ul li a:focus, .Link18 #TJK_dropDownMenu li#Link18 ul li a:active, /*change*/ .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active { position:relative !important; top:0 !important; }
+/*end*/
+.hidethis { height:1px; left:0; overflow:hidden; position:absolute; width:1px; }
+#TJK_dropDownMenu li ul li ul { margin-left:-1000px; }
+#TJK_dropDownMenu li ul li:hover ul { margin:-27px 0 0 170px; padding:0px; z-index:100000; position:absolute; padding-left:10px; }
+#TJK_dropDownMenu li ul li.arrow { background:url(../images/bullet.png) no-repeat 95% center #CFDFEE; margin-right:0px; }

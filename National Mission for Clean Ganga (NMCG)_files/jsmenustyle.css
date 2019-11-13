@@ -1,0 +1,150 @@
+
+/*left menu for main page(index.aspx)*/
+
+
+* { margin: 0px; padding: 0px; }
+
+BODY {
+	background-color: #F0FFFF;
+	margin: 0px;
+	/*padding: 0px 0px 10px 0px;*/
+	
+	background:url (images/templatemo_body.jpg)
+}
+
+BODY, TABLE, THEAD, TBODY, CAPTION, TR, TH, TD, H1, H2, H3, H4, H5, H6, DIV, P, BLOCKQUOTE, UL, OL, LI, FORM, TEXTAREA, INPUT, SELECT, OPTION {
+	font-family: arial,sans-serif;
+}
+
+BODY, TABLE, THEAD, TBODY, CAPTION, TR, TH, TD, DIV, P, BLOCKQUOTE, UL, OL, LI, FORM, TEXTAREA, INPUT, SELECT, OPTION {
+	/*font-size: 10pt;*/
+}
+
+BODY, TABLE, THEAD, TBODY, TR, TD, DIV, P, UL, OL, LI, FORM, TEXTAREA, INPUT, SELECT, OPTION {
+	font-weight: normal;
+}
+
+B, STRONG { font-weight: bold; }
+I { font-style: italic; }
+U { text-decoration: underline; }
+SUP { vertical-align: super; font-size: 0.8em; }
+SUB { vertical-align: sub; font-size: 0.8em; }
+IMG { border: 0px none; }
+
+A { color: #CC0000; background-color: transparent; text-decoration: none; }
+
+A:hover { color: #CC0000; background-color: transparent; text-decoration: underline; }
+
+DIV.head {
+	color: #FFFFFF;
+	background-color: #CC0000;
+	padding: 16px 20px 16px 20px;
+}
+
+H1 { font-size: 14pt; font-weight: bold; margin: 20px 0px 0px 0px; }
+H2 { font-size: 12pt; font-weight: bold; margin: 20px 0px 0px 0px; }
+H3 { font-size: 10pt; font-weight: bold; margin: 20px 0px 0px 0px; }
+P { margin: 5px 0px 0px 0px; }
+
+UL, OL { margin: 6px 0px 4px 18px; padding-left: 0px; list-style: square outside; }
+LI { padding-bottom: 4px; padding-left: 0px; } /*padding-left: 5px; date 14 sep 2012*/
+
+PRE { 
+	margin: 6px 0px 15px 30px;
+	padding: 10px 10px 20px 15px;
+	border-left: 1px solid #CC0000;
+	font-size: 9pt;
+	line-height: 110%;
+	color: #000000;
+	background-color: #EEEEEE;
+	width: 90%;
+	overflow: auto;
+	overflow-y: hidden;
+}
+html>body PRE { padding-bottom: 8px; }
+
+#content { margin: 40px 40px 0px 220px; }
+
+
+#navigation {
+	position: absolute;
+	top: 150px;
+	left: 15px;
+	width: 165px;
+}
+
+#navigation #valid {
+	margin: 25px 0px 0px 0px;
+}
+#navigation #valid IMG {
+	margin: 10px 0px 0px 3px;
+}
+
+#menu {
+	position: relative;
+	top: 0px;
+	left: 0px;
+	margin:0 0px;
+
+	list-style-type: square;
+}
+
+#menu LI { /*font-size: 7pt;*/ margin: 0px 0px 1px 0px; padding: 0px 0px 2px 0px; }
+#menu LI UL { margin: 0px 0px 0px 15px; list-style-type: disc; }
+#menu LI UL LI { padding: 0px 0px 1px 0px; }
+#menu LI UL LI UL { list-style-type: circle; }
+
+html>body #menu LI UL { margin: 0px 0px 0px 0px; }
+
+
+#menu A {
+	display: block;
+	line-height: 12pt;
+	font-weight: bold;
+	text-decoration: none;
+	background-color: transparent; padding:7px 7px 7px 0;
+}
+
+#menu A:hover { color: #FFFF99; background-color: transparent; }
+/*left menu for main page(index.aspx)*/
+.nav-left-bg {background:url("../red_css/images/left_col_bg.png") repeat-x scroll left top #006699; border:1px solid #9B0D0D; min-height:190px;  z-index: 999999;}
+
+
+/*-------------------------------------------Stylecssend-------------------------------------------------------------------------------------------------------*/
+
+UL#menu { visibility: hidden; 	list-style-type: square; }
+
+#menu A { display: block;  font-size: 75%;  }
+
+#menu A:hover, #menu A.unfolded, #menu A.unfolded:hover { color: #F8E38F; background-color: transparent; }
+
+#menu LI { position: relative; margin: 0px; padding: 0px 0px 0px 0px; padding-left:10px; }
+
+#menu LI UL, #menu LI UL LI UL {
+	display: none;
+	position: absolute;
+	top: 0px;
+	
+	padding: 1px;
+	list-style-type: none;
+
+ width:200px;
+}
+
+
+
+/*#menu LI UL { left: 120px; width: 110px; z-index: 100; }
+html>body #menu LI UL { left:130px; }*/
+
+.nav-left-bg ul {left:100%; position:absolute; top:0;  z-index:10;}
+
+/*.nav-left-bg-inner ul li ul li {background:url("../red_css/images/left_menu_arrow.png") no-repeat scroll 4px 12px transparent!important;}*/
+
+
+
+#menu LI UL LI UL { left: 90px; z-index: 200; }
+html>body #menu LI UL LI UL { left: 75px; }
+
+#menu LI UL LI, #menu LI UL LI UL LI { 	margin: 0px; padding: 1px 2px 1px 2px; }
+html>body #menu LI UL LI, html>body #menu LI UL LI UL LI { padding: 0px 2px 0px 2px; }
+html>body #menu LI UL LI A, html>body #menu LI UL LI UL LI A { padding:6px 6px 6px 14px; width:177px;  }

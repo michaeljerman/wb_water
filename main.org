@@ -125,18 +125,25 @@ A commonly used threshold for power is 80%. Presently, the true effect size woul
 \end{figure}
 
 
-\input{figures/did_india_main.tex} 
+# 
+\input{figures/did_india_main.tex}  
 
-\input{figures/did_india_other.tex}
+#
+\input{figures/did_india_other.tex} 
 
-\input{figures/did_india_other_b.tex}
+#
+\input{figures/did_india_other_b.tex} 
 
-\input{figures/did_china.tex}
+#
+\input{figures/did_china.tex} 
 
+#
 \input{figures/event_india_main.tex}
 
+#
 \input{figures/event_india_other.tex}
 
+#
 \input{figures/event_india_other2.tex}
 
 # \input{figures/event_china.tex}

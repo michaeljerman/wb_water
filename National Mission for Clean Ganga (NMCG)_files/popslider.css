@@ -1,0 +1,114 @@
+﻿.slider {
+  min-width: 800px;
+  min-height: 600px;
+  width:100%;
+  margin: 15px auto;
+ 
+}
+.slide1,.slide2,.slide3,.slide4,.slide5,.slide6,.slide7,.slide8,.slide9 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.slide1 {
+  background: url(images/Banner214.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade 10s infinite;
+-webkit-animation:fade 10s infinite;
+    background-size: 100% 75%;
+    background-position:top;
+    } 
+.slide2 {
+  background: url(images/PIB4.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade2 10s infinite;
+-webkit-animation:fade2 10s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+
+.slide3 {
+    background: url(../images/Culturalbackdrop.jpg)no-repeat center;
+      background-size: cover;
+    
+ background-size: 100% 75%;
+ background-position:top;
+
+}
+
+.slide4 {
+    background: url(images/PIB7.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade 10s infinite;
+-webkit-animation:fade 10s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+
+/*
+.slide5 {
+    background: url(images/Hording2.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade2 15s infinite;
+-webkit-animation:fade2 15s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+.slide6 {
+    background: url(images/Hording3.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade3 15s infinite;
+-webkit-animation:fade3 15s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+.slide7 {
+    background: url(images/Hording4.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade 15s infinite;
+-webkit-animation:fade 15s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+.slide8 {
+    background: url(images/Hording5.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade2 15s infinite;
+-webkit-animation:fade2 15s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+.slide9 {
+    background: url(images/Hording6.jpg)no-repeat center;
+      background-size: cover;
+    animation:fade3 15s infinite;
+-webkit-animation:fade3 15s infinite;
+ background-size: 100% 75%;
+ background-position:top;
+}
+*/
+
+
+
+@keyframes fade
+{
+  0%   {opacity:0}
+  33.333% { opacity: 1}
+  66.666% { opacity: 1}
+  100% { opacity: 1}
+}
+@keyframes fade2
+{
+  0%   {opacity:1}
+  33.333% { opacity: 1}
+  66.666% { opacity: 1 }
+  100% { opacity: 0}
+}
+@keyframes fade3
+{
+  0%   {opacity:1}
+  33.333% { opacity: 0}
+  66.666% { opacity: 1}
+  100% { opacity: 1}
+}

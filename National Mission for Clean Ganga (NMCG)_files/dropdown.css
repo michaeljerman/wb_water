@@ -1,0 +1,181 @@
+/*using for top menu of main page of website(index.aspx)*/
+
+.navigation_a { background: url("../images/") repeat-x scroll left top #006699; height: 45.5px; margin-top: 0px; width: 100%; z-index:99; position:relative; }
+.navigation_a li { list-style-type: none; margin: 0; }
+
+.navigation1_a { background: url("../images/") repeat-x scroll left top #006699; height: 40px; margin-top: 0px; width: 100%; z-index:100000; position:relative; }
+.navigation1_a li { list-style-type: none; margin: 0; }
+
+.navigation2_a { background: url("../images/") repeat-x scroll left top #006699; height: 40px; margin-top: 0px; width: 100%; z-index:100000; position:relative; }
+.navigation2_a li { list-style-type: none; margin: 0; }
+
+.navigation3_a { background: url("../images/") repeat-x scroll left top #006699; height: 40px; margin-top: 0px; width: 100%; z-index:100000; position:relative; }
+.navigation3_a li { list-style-type: none; margin: 0; }
+
+.topLinks { width:100%; clear: both; float: right; height:40px;}
+#TJK_dropDownMenu, #TJK_dropDownMenu * { margin: 10; padding: 10; z-index:1;}
+/* "Master" UL (the whole Menu) */
+#TJK_dropDownMenu { position:relative; width: 100%; font-size: 90%;  display: inline; margin:0px; padding:0px; }
+/* All LIs */
+#TJK_dropDownMenu li { position: relative; float: left; background: url(../images/) no-repeat scroll right top transparent; text-align:center; /*width:11%;*/}
+#TJK_dropDownMenu li.last { background:none; }
+/* All anchors */
+#TJK_dropDownMenu li a { display: block; padding:14px 0px; text-decoration: none; color:#ffffff; font-size:85%; font-weight:bold; line-height:14px;}
+#TJK_dropDownMenu li a:tooltip:hover:after{
+    background: #333;
+    background: rgba(0,0,0,.8);
+    border-radius: 5px;
+    bottom: 0px;
+    color: #fff;
+    content: attr(title);
+    left: 20%;
+    padding: -30px 35px;
+    position: absolute;
+    z-index: 0;
+    width: 220px;
+}
+#TJK_dropDownMenu li a:hover { background:url(../images/) repeat-x left top; display: block; padding:14px 0px; text-decoration: none; color:#fff; }
+.navigation li.active5 { background:url(../images/) repeat-x left top; }
+/* sub-menu LIs */
+/*ul#TJK_dropDownMenu li:hover{background:url(../images/nav-over.jpg) repeat-x left top; display: block;}hovering on main menus - by kg*/
+#TJK_dropDownMenu li ul li {border-left: 0;  border-bottom: 1px solid #fff; width: 180px; position: relative !important; /* ie Mac */ /*line-height: 0.2em;*/ background: #006699; text-align:left; display:block; }
+#TJK_dropDownMenu li ul li.different_width{width: 180px!important;}
+#TJK_dropDownMenu li#Link8 ul li { width: 235px;}
+#TJK_dropDownMenu li#Link9 ul li { width: 93px;}
+/* sub-menu Anchors */
+#TJK_dropDownMenu li#Link1 ul li a, #TJK_dropDownMenu li#Link2 ul li a, #TJK_dropDownMenu li#Link33 ul li a,#TJK_dropDownMenu li#Link3 ul li a, #TJK_dropDownMenu li#Link4 ul li a, #TJK_dropDownMenu li#Link5 ul li a, #TJK_dropDownMenu li#Link6 ul li a, #TJK_dropDownMenu li#Link7 ul li a, #TJK_dropDownMenu li#Link8 ul li a, #TJK_dropDownMenu li#Link9 ul li a, #TJK_dropDownMenu li#Link10 ul li a, #TJK_dropDownMenu li#Link11 ul li a, #TJK_dropDownMenu li#Link12 ul li a, #TJK_dropDownMenu li#Link13 ul li a, #TJK_dropDownMenu li#Link14 ul li a, #TJK_dropDownMenu li#Link15 ul li a, #TJK_dropDownMenu li#Link16 ul li a, #TJK_dropDownMenu li#Link17 ul li a, #TJK_dropDownMenu li#Link18 ul li a {/**/ font-weight: normal; float: none; padding: 4px 6px; background: none; font: 11px/15px; }
+/* sub-menu ULs */
+#TJK_dropDownMenu li ul, #TJK_dropDownMenu li ul li#Link2-1 ul { width: 100% !important;/* leaves room for padding */ position: absolute; height: auto; display: none; left: 0; font-size: 95%; padding-top:3px; margin:0px; padding:0px; }
+#TJK_dropDownMenu li ul li#Link2-1 ul { }
+
+#TJK_dropDownMenu li#Link1 { z-index:9; border-left: 0; text-align: center; width:8%;}
+#TJK_dropDownMenu li#Link2 { z-index:8; width:10%;
+    top: 0px;
+    left: 0px;
+}
+#TJK_dropDownMenu li#Link33 { z-index:8; width:8%;}
+
+#TJK_dropDownMenu li#Link3 { z-index:7; width:12%;}
+#TJK_dropDownMenu li#Link4 { z-index:6; text-align: center; width:11%;}
+#TJK_dropDownMenu li#Link5 { z-index:5; width:13%;}
+#TJK_dropDownMenu li#Link6 { z-index:4; width:12%;}
+#TJK_dropDownMenu li#Link7 { z-index:3; width:8%;}
+#TJK_dropDownMenu li#Link8 { z-index:2; width:9%;}
+#TJK_dropDownMenu li#Link9 { z-index:1; width:7%;}
+#TJK_dropDownMenu li#Link26 { z-index:1; width:7%;}
+#TJK_dropDownMenu li#Link10 { z-index:9; border-left: 0; text-align: center; }
+#TJK_dropDownMenu li#Link11 { z-index:8; border-left: 0; }
+#TJK_dropDownMenu li#Link12 { z-index:7; border-left: 0; }
+#TJK_dropDownMenu li#Link13 { z-index:6; text-align: center; border-left: 0; }
+#TJK_dropDownMenu li#Link14 { z-index:5; border-left: 0; }
+#TJK_dropDownMenu li#Link15 { z-index:4; border-left: 0; }
+#TJK_dropDownMenu li#Link16 { z-index:3; border-left: 0; }
+#TJK_dropDownMenu li#Link17 { z-index:2; border-left: 0; }
+#TJK_dropDownMenu li#Link18 { z-index:1; border-left: 0; }
+#TJK_dropDownMenu li ul li span { padding: 3px 10px; display: block; color: #000000; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 span { background: none; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 a { background: url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a { background: none; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 a:hover, #TJK_dropDownMenu li#Link2 ul li#Link2-1 a:active, #TJK_dropDownMenu li#Link2 ul li#Link2-1 a:focus { color: #000000; background: #4d8fc0 url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:hover, #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active, #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus { background: #4276b2; }
+#TJK_dropDownMenu li:hover ul, #TJK_dropDownMenu li.msieFix ul { display: block; z-index: 10; }
+#TJK_dropDownMenu li#Link2 ul li#Link2-1:hover ul, #TJK_dropDownMenu li#Link2 ul li#Link2-1:active ul, #TJK_dropDownMenu li#Link2 ul li#Link2-1:focus ul, #TJK_dropDownMenu li#Link2 .msieFix ul li.msieFix ul { display: block; z-index: 10; left: 180px; top: 0 !important; }
+#TJK_dropDownMenu li#Link1 ul li a:hover, #TJK_dropDownMenu li#Link1 ul li a:active, #TJK_dropDownMenu li#Link1 ul li a:focus, #TJK_dropDownMenu li#Link2 ul li a:hover, #TJK_dropDownMenu li#Link2 ul li a:active, #TJK_dropDownMenu li#Link2 ul li a:focus, #TJK_dropDownMenu li#Link3 ul li a:hover, #TJK_dropDownMenu li#Link3 ul li a:active, #TJK_dropDownMenu li#Link3 ul li a:focus, #TJK_dropDownMenu li#Link4 ul li a:hover, #TJK_dropDownMenu li#Link4 ul li a:active, #TJK_dropDownMenu li#Link4 ul li a:focus, #TJK_dropDownMenu li#Link5 ul li a:hover, #TJK_dropDownMenu li#Link5 ul li a:active, #TJK_dropDownMenu li#Link5 ul li a:focus, #TJK_dropDownMenu li#Link6 ul li a:hover, #TJK_dropDownMenu li#Link6 ul li a:active, #TJK_dropDownMenu li#Link6 ul li a:focus, #TJK_dropDownMenu li#Link7 ul li a:hover, #TJK_dropDownMenu li#Link7 ul li a:active, #TJK_dropDownMenu li#Link7 ul li a:focus,       #TJK_dropDownMenu li#Link33 ul li a:hover, #TJK_dropDownMenu li#Link33 ul li a:active, #TJK_dropDownMenu li#Link33 ul li a:focus, /*#TJK_dropDownMenu li#Link8 ul li a:hover,
+#TJK_dropDownMenu li#Link8 ul li a:active,
+#TJK_dropDownMenu li#Link8 ul li a:focus,
+
+
+Change*/
+#TJK_dropDownMenu li#Link9 ul li a:hover, #TJK_dropDownMenu li#Link9 ul li a:active, #TJK_dropDownMenu li#Link9 ul li a:focus /*Change*/ { background: #d53f45; color: #fff; }
+/*Change 4 hindi*/
+/*Start*/
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 span { background: none; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 a { background: url(../images/) no-repeat 95% 8px;}
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a { background: none; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 a:hover, #TJK_dropDownMenu li#Link11 ul li#Link11-1 a:active, #TJK_dropDownMenu li#Link11 ul li#Link11-1 a:focus { color: #fff; background: #044676 url(../images/) no-repeat 95% 8px; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:hover, #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active, #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus { background: #044676; }
+#TJK_dropDownMenu li:hover ul, #TJK_dropDownMenu li.msieFix ul { display: block; z-index: 10; }
+#TJK_dropDownMenu li#Link11 ul li#Link11-1:hover ul, #TJK_dropDownMenu li#Link11 ul li#Link11-1:active ul, #TJK_dropDownMenu li#Link11 ul li#Link11-1:focus ul, #TJK_dropDownMenu li#Link11 .msieFix ul li.msieFix ul { display: block; z-index: 10; left: 180px; top: 0 !important; }
+#TJK_dropDownMenu li#Link10 ul li a:hover, #TJK_dropDownMenu li#Link10 ul li a:active, #TJK_dropDownMenu li#Link10 ul li a:focus, #TJK_dropDownMenu li#Link11 ul li a:hover, #TJK_dropDownMenu li#Link11 ul li a:active, #TJK_dropDownMenu li#Link11 ul li a:focus, #TJK_dropDownMenu li#Link12 ul li a:hover, #TJK_dropDownMenu li#Link12 ul li a:active, #TJK_dropDownMenu li#Link12 ul li a:focus, #TJK_dropDownMenu li#Link13 ul li a:hover, #TJK_dropDownMenu li#Link13 ul li a:active, #TJK_dropDownMenu li#Link13 ul li a:focus, #TJK_dropDownMenu li#Link14 ul li a:hover, #TJK_dropDownMenu li#Link14 ul li a:active, #TJK_dropDownMenu li#Link14 ul li a:focus, #TJK_dropDownMenu li#Link15 ul li a:hover, #TJK_dropDownMenu li#Link15 ul li a:active, #TJK_dropDownMenu li#Link15 ul li a:focus, #TJK_dropDownMenu li#Link18 ul li a:hover, #TJK_dropDownMenu li#Link18 ul li a:active, #TJK_dropDownMenu li#Link18 ul li a:focus { background: #044676; color: #ffffff; }
+/*#TJK_dropDownMenu li#Link1 a, #TJK_dropDownMenu li#Link4 a { background: none; }*/
+#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus { color: #fff;/*background: #FFFFFF url('../images/down_arrow2.gif') no-repeat 95% 8px;*/ }
+#TJK_dropDownMenu li#Link1 a:hover, #TJK_dropDownMenu li#Link1 a:active, #TJK_dropDownMenu li#Link1 a:focus, #TJK_dropDownMenu li#Link4 a:hover, #TJK_dropDownMenu li#Link4 a:active, #TJK_dropDownMenu li#Link4 a:focus { color: #000000;  /*background: #FFFFFF;*/ }
+.Link1 #TJK_dropDownMenu li#Link1 a, .Link2 #TJK_dropDownMenu li#Link2 a, .Link3 #TJK_dropDownMenu li#Link3 a, .Link4 #TJK_dropDownMenu li#Link4 a, .Link5 #TJK_dropDownMenu li#Link5 a, .Link6 #TJK_dropDownMenu li#Link6 a {/*color: #ffffff;*/ }
+.Link1 #TJK_dropDownMenu li#Link1 ul, .Link2 #TJK_dropDownMenu li#Link2 ul, .Link3 #TJK_dropDownMenu li#Link3 ul, .Link4 #TJK_dropDownMenu li#Link4 ul, .Link5 #TJK_dropDownMenu li#Link5 ul, .Link6 #TJK_dropDownMenu li#Link6 ul, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul,
+.Link8 #TJK_dropDownMenu li#Link8 ul,
+*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul { display: block; top:-1000px; text-align:center; }
+/* "trigger" and "msieFix" classes */
+#TJK_dropDownMenu li.msieFix a { }
+/* last nested UL. keeping it in
+#TJK_dropDownMenu li#Link6 ul {left:-2.3em !important;}*/
+
+/* If JS is OFF we need to style the links in the sub-menu of the current page     */
+/* so they are accessible to keyboard users. Using a class on each link would let  */
+/* us stick each link in the same place, but we would have to plug a lot of        */
+/* attributes in the markup and many rules here, so...                             */
+.Link1 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link1 #TJK_dropDownMenu li#Link1 ul li a:active, .Link2 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li a:active, .Link3 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link3 #TJK_dropDownMenu li#Link3 ul li a:active, .Link4 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link4 #TJK_dropDownMenu li#Link4 ul li a:active, .Link5 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link5 #TJK_dropDownMenu li#Link5 ul li a:active, .Link6 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link6 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active, 
+change*/ .Link9 #TJK_dropDownMenu li#Link8 ul li a:focus, .Link9 #TJK_dropDownMenu li#Link8 ul li a:active, /*change*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active { position:absolute !important; top:1028px !important; }
+/* IF JS IS ON we need to reset the rules that let keyboard users access the sub-menu on the page */
+.Link1 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link1 #TJK_dropDownMenu li#Link1 ul li a:active, .Link2 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li a:active, .Link3 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link3 #TJK_dropDownMenu li#Link3 ul li a:active, .Link4 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link4 #TJK_dropDownMenu li#Link4 ul li a:active, .Link5 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link5 #TJK_dropDownMenu li#Link5 ul li a:active, .Link6 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link6 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active,
+change*/ .Link9 #TJK_dropDownMenu li#Link9 ul li a:focus, .Link9 #TJK_dropDownMenu li#Link9 ul li a:active, /*change*/ .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:focus, .Link2 #TJK_dropDownMenu li#Link2 ul li#Link2-1 ul li a:active { position:relative !important; top:0 !important; }
+/*Change 4 Hindi*/
+
+
+/*Start*/
+/*#TJK_dropDownMenu li#Link10 a,
+#TJK_dropDownMenu li#Link13 a {background: none;}*/
+
+#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus {color: #000;} /* 31 may 2012 */
+
+/*#TJK_dropDownMenu a:hover, #TJK_dropDownMenu a:active, #TJK_dropDownMenu a:focus { color: #fff;background: #FFFFFF url('../images/down_arrow2.gif') no-repeat 95% 8px; }*/
+
+
+/*#TJK_dropDownMenu li#Link10 a:hover,
+#TJK_dropDownMenu li#Link10 a:active,
+#TJK_dropDownMenu li#Link10 a:focus, 
+#TJK_dropDownMenu li#Link13 a:hover,
+#TJK_dropDownMenu li#Link13 a:active,
+#TJK_dropDownMenu li#Link13 a:focus 
+{color: #fff;  background: #FFFFFF;}*/
+
+.Link10 #TJK_dropDownMenu li#Link10 a, .Link11 #TJK_dropDownMenu li#Link11 a, .Link12 #TJK_dropDownMenu li#Link12 a, .Link13 #TJK_dropDownMenu li#Link13 a, .Link14 #TJK_dropDownMenu li#Link14 a, .Link15 #TJK_dropDownMenu li#Link15 a { color: #ffffff; }
+.Link1 #TJK_dropDownMenu li#Link10 ul, .Link2 #TJK_dropDownMenu li#Link11 ul, .Link3 #TJK_dropDownMenu li#Link12 ul, .Link4 #TJK_dropDownMenu li#Link13 ul, .Link5 #TJK_dropDownMenu li#Link14 ul, .Link6 #TJK_dropDownMenu li#Link15 ul, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul,
+.Link8 #TJK_dropDownMenu li#Link8 ul,
+*/ .Link2 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul { display: block; top:-1000px; }
+/* "trigger" and "msieFix" classes */
+#TJK_dropDownMenu li.msieFix a { }
+/* last nested UL. keeping it in
+#TJK_dropDownMenu li#Link6 ul {left:-2.3em !important;}*/
+
+/* If JS is OFF we need to style the links in the sub-menu of the current page     */
+/* so they are accessible to keyboard users. Using a class on each link would let  */
+/* us stick each link in the same place, but we would have to plug a lot of        */
+/* attributes in the markup and many rules here, so...                             */
+.Link10 #TJK_dropDownMenu li#Link1 ul li a:focus, .Link10 #TJK_dropDownMenu li#Link1 ul li a:active, .Link11 #TJK_dropDownMenu li#Link2 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link2 ul li a:active, .Link12 #TJK_dropDownMenu li#Link3 ul li a:focus, .Link12 #TJK_dropDownMenu li#Link3 ul li a:active, .Link13 #TJK_dropDownMenu li#Link4 ul li a:focus, .Link13 #TJK_dropDownMenu li#Link4 ul li a:active, .Link14 #TJK_dropDownMenu li#Link5 ul li a:focus, .Link14 #TJK_dropDownMenu li#Link5 ul li a:active, .Link15 #TJK_dropDownMenu li#Link6 ul li a:focus, .Link15 #TJK_dropDownMenu li#Link6 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active, 
+change*/ .Link18 #TJK_dropDownMenu li#Link18 ul li a:focus, .Link18 #TJK_dropDownMenu li#Link18 ul li a:active, /*change*/ .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active { position:absolute !important; top:1028px !important; }
+/* IF JS IS ON we need to reset the rules that let keyboard users access the sub-menu on the page */
+.Link10 #TJK_dropDownMenu li#Link10 ul li a:focus, .Link10 #TJK_dropDownMenu li#Link10 ul li a:active, .Link11 #TJK_dropDownMenu li#Link11 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li a:active, .Link12 #TJK_dropDownMenu li#Link12 ul li a:focus, .Link12 #TJK_dropDownMenu li#Link12 ul li a:active, .Link13 #TJK_dropDownMenu li#Link13 ul li a:focus, .Link13 #TJK_dropDownMenu li#Link13 ul li a:active, .Link14 #TJK_dropDownMenu li#Link14 ul li a:focus, .Link14 #TJK_dropDownMenu li#Link14 ul li a:active, .Link15 #TJK_dropDownMenu li#Link15 ul li a:focus, .Link15 #TJK_dropDownMenu li#Link15 ul li a:active, /*
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:focus,
+.Link7 #TJK_dropDownMenu li#Link7 ul li a:active,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:focus,
+.Link8 #TJK_dropDownMenu li#Link8 ul li a:active,
+change*/ .Link18 #TJK_dropDownMenu li#Link18 ul li a:focus, .Link18 #TJK_dropDownMenu li#Link18 ul li a:active, /*change*/ .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:focus, .Link11 #TJK_dropDownMenu li#Link11 ul li#Link11-1 ul li a:active { position:relative !important; top:0 !important; }
+/*end*/
+.hidethis { height:1px; left:0; overflow:hidden; position:absolute; width:1px; }
+#TJK_dropDownMenu li ul li ul { margin-left:-1000px; }
+#TJK_dropDownMenu li ul li:hover ul { margin:-27px 0 0 170px; padding:0px; z-index:100000; position:absolute; padding-left:10px; }
+#TJK_dropDownMenu li ul li.arrow { background:url(../images/bullet.png) no-repeat 95% center #CFDFEE; margin-right:0px; }
